@@ -268,6 +268,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--h3);margin:6px 0}
 </main>
 
 <footer id="footer"></footer>
+<div id="dupOverlay" style="position:fixed;inset:0;background:rgba(22,26,56,.85);display:none;align-items:center;justify-content:center;z-index:60"><div style="background:var(--card);border-radius:10px;padding:24px 28px;max-width:480px"><h2 style="margin:0 0 8px;color:var(--h3)">Program opened in another window</h2><p>Only one window can work with the journal at a time, so that certificate numbers do not clash. You can close this window.</p><button class="btn" id="dupHere">Work in this window</button></div></div>
 <div id="overlay"><div class="box">
   <h2>Connect the program folder</h2>
   <p id="ovText">Select the <b>EASA FORM 1 GENERATOR</b> folder (the one with the start shortcut; the program uses its <b>_app</b> subfolder). Everything is saved there, so all PCs with access to the shared folder see the same log.</p>
@@ -886,7 +887,7 @@ async function issue() {
   }
   const sig = await loadSig(eng.sig);
   if (!sig && !confirm("No signature file found for " + eng.name + ". Issue without electronic signature (to be signed by hand)?")) return;
-  btn.disabled = true;
+  btn.disabled = true; S.busy = (S.busy || 0) + 1;
   try {
     await loadRecords();
     if ((await syncCheck()).length && !confirm("A sync or numbering problem was found (see the red banner). Issue anyway?")) return;
@@ -918,7 +919,7 @@ async function issue() {
     clearItem();
     if (keepQueue) toast(`${S.queue.length} item(s) left in the queue.`, "", 4000);
   } catch (e) { console.error(e); toast("Saving failed: " + esc(e.message), "err", 10000); }
-  finally { btn.disabled = false; }
+  finally { btn.disabled = false; S.busy--; }
 }
 
 /* ====================================================================== */
@@ -1133,7 +1134,7 @@ async function issueQueue() {
   const dup = items.map(q => S.records.find(r => same(r, q))).filter(Boolean);
   if (dup.length) { toast("Already issued: " + esc(dup.map(r => r.id).join(", ")) + ". Remove these items from the queue.", "err", 12000); return; }
   if (!confirm(`${eng.name}, ${eng.auth}: I have reviewed all ${items.length} certificates and release them to service with my signature. Continue?`)) return;
-  const btn = $("#qIssueAll"); btn.disabled = true; let done = 0;
+  const btn = $("#qIssueAll"); btn.disabled = true; S.busy = (S.busy || 0) + 1; let done = 0;
   try {
     for (const q of items) {
       let n = nextNumberCached(), file, id;
@@ -1148,7 +1149,7 @@ async function issueQueue() {
     }
     toast(`Issued: ${done} of ${items.length}`, "ok", 15000);
   } catch (e) { console.error(e); toast("Saving failed: " + esc(e.message), "err", 10000); }
-  if (done) { await touchStation(S.records[S.records.length - 1].id); await writeLogCsv(); }
+  try { if (done) { await touchStation(S.records[S.records.length - 1].id); await writeLogCsv(); } } finally { S.busy--; }
   S.batchReviewed = null; renderLog(); renderQueue(); schedulePreview();
 }
 async function addToQueue() {
@@ -1270,8 +1271,32 @@ function renderAll() { renderFooter(); renderProjects(); fillSettingsForm(); ren
 /* ====================================================================== */
 /*  Language (RU / EN) and theme (light / dark)                          */
 /* ====================================================================== */
-const APP_VERSION = "1.12", APP_DATE = "23.12.2026";
+const APP_VERSION = "1.13", APP_DATE = "23.12.2026";
 document.title = "EASA Form 1 Generator " + APP_VERSION + " - Fleet Air International";
+/* One window only: a newly opened window takes over and the older one closes itself
+   (waits while it is still issuing). Same origin only (desktop shortcut or web app). */
+(function singleInstance() {
+  let bc; try { bc = new BroadcastChannel("f1gen-instance"); } catch (e) { return; }
+  const me = Date.now() + "-" + Math.random().toString(36).slice(2);
+  const yieldTo = () => {
+    if (S.busy) { setTimeout(yieldTo, 500); return; }
+    window.close();
+    setTimeout(() => { const o = document.getElementById("dupOverlay"); if (o) o.style.display = "flex"; }, 400);
+  };
+  bc.onmessage = e => { const m = e.data || {}; if (m.t === "open" && m.id !== me) yieldTo(); };
+  bc.postMessage({ t: "open", id: me });
+  document.getElementById("dupHere").onclick = () => location.reload();
+})();
+/* App window (desktop shortcut or installed app): open maximized. A normal browser tab is left alone. */
+(function maximize() {
+  const app = matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: minimal-ui)").matches || !window.menubar.visible;
+  if (!app) return;
+  const fit = () => {
+    if (screen.availWidth - window.outerWidth <= 8 && screen.availHeight - window.outerHeight <= 8) return;
+    try { window.moveTo(screen.availLeft || 0, screen.availTop || 0); window.resizeTo(screen.availWidth, screen.availHeight); } catch (e) {}
+  };
+  fit(); setTimeout(fit, 300);
+})();
 /* UI font: Carlito from assets.js (brand typeface, same files as the PDF font; no network) */
 try { const b2u = b => Uint8Array.from(atob(b), c => c.charCodeAt(0)); for (const [w, k] of [["400", "carlito"], ["700", "carlitoBold"]]) { const ff = new FontFace("Carlito", b2u(F1_ASSETS[k]), { weight: w }); document.fonts.add(ff); ff.load(); } } catch (e) {}
 const RU = {
@@ -1302,7 +1327,7 @@ const RU = {
   "Sync or numbering problem found, see the red banner.": "Проблема синхронизации или нумерации, см. красную плашку.",
   "Add to queue": "Добавить в очередь", "Clear queue": "Очистить очередь", "Queue (shared, stored in config/queue.json)": "Очередь (общая, config/queue.json)",
   "Search number, P/N, S/N, description...": "Поиск: номер, P/N, S/N, наименование...", "Reload": "Обновить", "Export CSV": "Экспорт CSV", "Print log (FAI.145-14) PDF": "Печать журнала (FAI.145-14) PDF",
-  "New aircraft": "Новый самолёт", "Select aircraft": "Выбор самолёта", "Aircraft ID (short)": "ID самолёта (кратко)", "Customer": "Заказчик",
+  "New aircraft": "Новый самолёт", "Program opened in another window": "Программа открыта в другом окне", "Only one window can work with the journal at a time, so that certificate numbers do not clash. You can close this window.": "С журналом может работать только одно окно, чтобы номера сертификатов не пересеклись. Это окно можно закрыть.", "Work in this window": "Работать в этом окне", "Select aircraft": "Выбор самолёта", "Aircraft ID (short)": "ID самолёта (кратко)", "Customer": "Заказчик",
   "Aircraft type (text)": "Тип ВС (текст)", "AMM database": "База AMM", "Registration": "Регистрация", "Aircraft TSN": "TSN самолёта", "Aircraft CSN": "CSN самолёта",
   "AMM revision text (empty = automatic from database)": "Ревизия AMM (пусто = из базы)", "Save aircraft": "Сохранить самолёт",
   "Organisation and form": "Организация и форма", "1. Approving Competent Authority/Country": "1. Approving Competent Authority/Country", "4. Organisation name and address": "4. Organisation name and address",
