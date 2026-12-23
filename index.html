@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAALnklEQVR4Xu1beWxcxRn/zbz39vaGJMbOjUlCyFGaEosKSIhpBQpJoRDoBkopaqUqIIVySKhST0AtpaUHkisuVYI/ikQVA+FWihJCGlIOkUJAJBBMMI6JwXFi7+W93pupvnm76/V617v7vMaOyi96yq535u18v++c780y1AYGhDja+hhiMVbb1AlGICCxu0kCHQKArPO3hTSo62RB9eutpEUG3MGAu4hVLDhrzXRryL0SXCyREs1MiilBimRMALwPXHwkIff3Htrdb6vqDg7cRdZQ1iLGIIBY7LDoNvPPWHuBhLZZSnkxY1ozYwygaypBSqh/QpDwOyWXfz966JWd9hKHZSlGGSnsCc0Lz2syNM9fAHYdYxxSWpBSCEhifAqCSQ7GOWeaIgNSPCmEedvRj/ccKUdCCQJs4eedvvYcqetbOddahJUW6o7EAiq6zWRDkpbAiAqDCyk+ZzJ9TU/nq7tLkVBEgPIZMXvRt1o5Zy8zICiFMMGgT7ZUjiBhMs51CSQZMut6Ptrz72ISSKM5qNezl7Q1co5tDOzkFp7AoEtpWQzwQOpPzl3cNs9Ok6RoGwUEhFS0Z5Zs51yfL0Xm5NX8CDCNrJhpWqOUeLg4I2RdwPb7OYvWnse5/h9iDWBTIsXVDVJaXDM0CGvdkc5dL+VcwbaAUO5r2E0qzklW70pq8sGUTNKCuKVwMWQBdMmFCy+almSZw4zzGZCSBleV6HVNq3Jk1vgYIISEEOUzKdUZnDMK5KPubVkiu7yaIe3iRQ5paWtxd/eeXgoBuqrt0WGlWHoV14wZUpgCUOmuIoin/hODoCKkKqjvl3C5XfD7vCMEsYXmsCwL6XQGqVQaJnli0b0DDX4Yuu6EBKLe4tzwSQPfBPAM2tq4rjY2u8nq2ZmccSmpyGEjskNJkAb9fi9+dN1GGIa9IFUhjgGaQ0J+cOgwdu56HR6POz/PNE3E4gkE/D7MmdOEJYtbsHjhAuh61sKU/hieeeFlHO3tg8swaieBXJsxCCaXKQJiMabndnUcrLlas6eFkCkGAn7cfecIl6oK257dgedefAU+n1eRkslkMKv5VLT/7AYsX7YILQvmKnJLYf+7H+CTrh64Xa7aCchCSiUraAeZL3BI9VU5fQFI6+FILG/OOQsgMy4FMmmKGZFoLD+W5pDJz2qeidCV6/LTcjGC4gUZrxS2hWVMs6KlVYbMizruCo8EIjMtdAFltiXgzv6toSEwyv/JogpBrkLCkr8TJLcJqORmtWLcBAyblb3AZCqFu+99GJFIDBpliIL4KKQEZwwfdx1RVkNazgllmhbe3n8Q771/CO8f6MTe1/6Lm278Aa4JbVCfaVpVcblm1I2AHMicH3v8OfR+cQwuY6SfqnwLwGXoyv/JauiiYNh5uBuXXL4Z8aEEDE1DOBrDj6+/smaBakXdCSCNBoMBJJKpspGaxhTXAUSEy2XA63Ery7GkhMYnRuuFqDsBBBLE7TJglElVZCWlQCSo3A8qlmgHPvGoGwG54ER5/PknHiypYTt9Wrjy+7eg69PP4PG47Cg/iagbATmQkM1NM8cQSeazxlTAxDvZKOS2H1MDdbcA8t3uI73Kl9VmJotcnWBapqr86p3PnaJuBOQEpDR2+aYt+OLY8bJZgPY3FCgn2/8JdSOgEBTWaLdL8a3URrHWknsiMSEEENSjgxpXripHQP1P5XQpN6GKkMpvGkOfk+WN1VuohAkjoFaQICcGwspkSPhw/wCSqfSo24TDMdWDSGcyEJZQtQbtHO0eTu2YEgSQBqk0vuqKi6FruuoGUW9gxbJFSiJ6n8Pll31bbZlpO0zo7unFnr37VExxQsKkE5DrLQQbAmj/8y9LqpB2hjncuuX6EWN27HoN/9qxV+0nym3Dx0LdCKjV34tB2otE4wW9BdI8HxUHVIkspdo+UxyIxYfGlVLHTQC5Hl0U8XmZqF8tSGC6CnsLxa5NXetsazE/fjxwRAAtkALVwEAE6zdutn0020em3B4OR1WkrsYnc/eiALj+iuy9qkH2+2KxIQT8XkfmT3BEAIF8lxqZBz88PDLZM6Z2grVUemXvVQXIDagp6xTOZ2ZJ8Hmp0VUYASgv156SiITR96qMXFPFKcZFAMEWtnaBS6Ge96oWk7AbnFr4ioCppY8vH18R8OVzPrXwf09AQRrk2U28g438yQT1BHRY78MEmElIZkGamdo7GScLaK8CC8Ic7jPora2bsW/fDQiu+RV0dwPMVKSmMrZeyNWS9SmpSkPtO9xBWOkIPv/0UrRdeCdZQKsa7Zm1CtxzCnjixIQQQB1idXpTFc4Fr+mJL4CMZX9Gz0Bzra5RYwvmOYEiwDsDIjmQnX7hsAsIcwgsY0BmhpyfA84+/cw96SZ3yzVzsvKp93QIRz3spdcWkMpITA9waJwhkhCqJHYb1O9D6XkOofYNuhsiHc/foSgIEv3ZYFglSEh6nOdzM9x/4yw0TdMQ8NC+nuFgTwo/+Vuv0igJeP8Ns9Dg5bj/xQE8/XoUAS+H181wz/WNuPgbfmUfsYTAH586jqffiMLn5jjFP3LettejmObjeZJrAx224NRIGE0AYw67ilnQ4lfMdyOZEWh/fgCGzjAQs2DoHOG4hSvODeCs0+wjEteuDeKFt2KIDAlsXncKLj0ngHueOI53Pkli7Qqfaq6QNcSTAt89Z+S8Z9+MVX0mqxyomZz7bNgCBBvfzlACaVNiMC7w9uGkMuETUducdY3h6tVBHD1h4tWDCYRWN2DJXBfe+DChLIIQ9HHlCg9tH0A0IdAY1BVxV68pmjfHhc7eNLwupohyBDksKw/MblW3EVz2jYdasqqUKdHSZGDbz+fhn7fPxe0bZ6A/amHpPBe+dpobW/dG8KenjquHJpec7VfEPPVaFG91JrFlw3Q8/Yt52PuHFly7dhr6IyaWznOPmreh1Y9EuvKJtLEgGPpGWQCXdDLReWuTAp/XYDh0NI1N934Gl8EgLEDnwEUr/er7Vi/1Yn6joQLg+lUBPLR9EN3HMth4Tw8WNhtYtciD3/+wCTdfNh3/eCWs4kLxvA2tATy4fRCWY/Wr3uXwIalY7z77jZSnOjKnLFTE58DMBg3rWwNw6cBQSmLH/ji+d34D4imBtAnMn6njg560sorl892YO1PH11vceO7NGPoj9EAViMQF/B6uXIXiQPG8c5d4seu9OBp8XFmTA+Rl1XMuwDgjs3DqVWrhXX2mygK/3tSoyPi4N6383qUzPLojjN9u7Vdmv7LFjUdvno3zl3rxblcKl5wdwDVrgipwfvJFBr95/BiWznXB0Bge2RnG74rmnbfUi53vxp224iUYVy5AymehkNQ6Opi18tbO1VzzvSoyCTq65WiTRIKqeEJaoYOp6pyPXehQgKQaQDVAhYTHsM8DD8boBBhwalBXnx+PWsrHKdURSs0ja0uma9cV/dxHczdwmYp+5532xS+Gtkote1pBYvkdMPSBwwc0w3u6yCRopTWTUOyWheVtwdMtm6TsMwQ6UkgJWFWCEtB1pmIEFUiEUvNoXM3npyTlOReEmeozzcAZBx5oUtUQCSlDW8EP3MXSTON3c4OoZ6YDvwLRWXjZGrf/Vgw1jk7mZxVJ1kOBk4aSBdHccvNqFt4OciZpnwH3HnigOUYyA2z4yGgotFXr6Nhkrfxp5xN6oPkqM34sDUjdiSVMKUgIEl73N7oy8f6Xzuzdt4HW19GxSf3CtPAMC8OdYG3ocg2G+WO6Z9pVVjoGYSbp+LyzWDvZUL8cc2maOwgzObjdbaWufrP9jKhalv0DiuJASoTYH6y8tWsL4/ptjBuLmGZMtijOIEwIK9UNKdvfuW/BX1WWk5LqnXwELeGd0q6UGZPn3tbtTUjtAsbMVkjZJKQ1jlLpywEtnTNNSs76meRvJ8KxPR8+sixq61rkFVwRlB4rDjpJMJYsFWpfyUIh8L7llcZNTTStgOzYREGw/I/A/gcCERUShUgtOAAAAABJRU5ErkJggg==">
+<title>EASA Form 1 Generator 1.9 - Fleet Air International</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--navy:#1b2440;--navy2:#2c3a63;--bg:#f3f4f7;--card:#fff;--line:#d9dce4;--line2:#eef0f4;--text:#1d2130;--muted:#6b7183;--accent:#2f6fde;--ok:#1f8a4c;--warn:#b7791f;--bad:#c0392b;--chip:#eef3fd;--chipbd:#cddaf5;--inbg:#fff;--inbd:#c5cad6;--soft:#f4f5f8;--hover:#f4f7fd;--sel:#eaf6ee;--selbd:#9fd3b2;--th:#eef0f5;--warnbg:#fff6e5;--warnbd:#f0d29b}
+[data-theme=dark]{--navy:#10131b;--navy2:#1a2133;--bg:#0f1117;--card:#181b24;--line:#2b303d;--line2:#232733;--text:#e3e6ee;--muted:#9097a8;--accent:#4c8dff;--ok:#2fa865;--warn:#e0a640;--bad:#ef6a5a;--chip:#1e2a44;--chipbd:#2f4166;--inbg:#11141b;--inbd:#353b4b;--soft:#1f232d;--hover:#212736;--sel:#183325;--selbd:#2b6b45;--th:#1f232d;--warnbg:#2e2614;--warnbd:#5e4a1c;color-scheme:dark}
+[data-theme=dark] .card h3,[data-theme=dark] details summary,[data-theme=dark] #overlay h2{color:#9db7f5}
+[data-theme=dark] .badge{background:#2a2f3c;color:#c9cedb}[data-theme=dark] .badge.rem{background:#4a2d17;color:#ffc69a}[data-theme=dark] .badge.ins{background:#173b26;color:#9be3b6}[data-theme=dark] .badge.tst{background:#1f2a55;color:#b3c1ff}
+footer{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding:14px 18px 22px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:6px}
+footer a{color:var(--accent);text-decoration:none}
+.segs{display:flex;gap:10px;margin-bottom:4px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;color:var(--text);padding:6px 12px;font:inherit;cursor:pointer}
+.seg button.on{background:var(--chip);color:var(--accent);font-weight:600}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:13px/1.4 "Segoe UI",Calibri,Arial,sans-serif;color:var(--text);background:var(--bg)}
+header{display:flex;align-items:center;gap:16px;padding:8px 16px;background:var(--navy);color:#fff}
+header img{height:22px;filter:brightness(0) invert(1)}
+header .title{font-weight:600;font-size:15px}
+header .sp{flex:1}
+header .pill{font-size:12px;padding:3px 9px;border-radius:10px;background:rgba(255,255,255,.12)}
+header .pill.ok{background:rgba(31,138,76,.85)}header .pill.bad{background:rgba(192,57,43,.9)}
+header select{font:inherit;padding:3px 6px;border-radius:4px;border:0;width:auto;max-width:260px}
+nav{display:flex;gap:2px;padding:0 16px;background:var(--navy2)}
+nav button{background:none;border:0;color:#cfd6ea;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
+nav button.on{color:#fff;border-bottom-color:#7fb0ff}
+nav .cnt{background:#7fb0ff;color:var(--navy);border-radius:8px;padding:0 6px;font-size:11px;margin-left:4px}
+main{padding:14px 16px}
+.tab{display:none}.tab.on{display:block}
+.grid2{display:grid;grid-template-columns:minmax(460px,1fr) minmax(420px,1.15fr);gap:14px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.card h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--navy2)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.f{display:flex;flex-direction:column;gap:3px;flex:1;min-width:90px}
+.f label{font-size:11px;color:var(--muted);font-weight:600}
+input,select,textarea{font:inherit;padding:5px 7px;border:1px solid var(--inbd);border-radius:5px;background:var(--inbg);color:var(--text);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--chipbd);border-color:var(--accent)}
+input.up{text-transform:uppercase}
+input.up::placeholder{text-transform:none}
+input.big{font-size:15px;padding:7px 9px;font-weight:600}
+input[readonly]{background:var(--soft)}
+.fixed{display:flex;gap:24px;font-size:12.5px;color:var(--muted);margin-top:4px;padding:6px 8px;background:var(--soft);border-radius:5px}
+.pos{display:flex;gap:8px;align-items:center;padding:6px 8px;border:1px solid var(--line);border-radius:5px;margin-top:4px;cursor:pointer;font-size:12.5px}
+.pos:hover{background:var(--hover)}.pos.sel{background:var(--sel);border-color:var(--selbd)}.pos .t{flex:1}
+.opt-off{color:var(--muted)}
+textarea{resize:vertical}
+.btn{font:inherit;font-weight:600;padding:6px 13px;border-radius:5px;border:1px solid var(--inbd);background:var(--card);cursor:pointer;color:var(--text)}
+.btn:hover{background:var(--hover)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}.btn.pri:hover{background:#2a62c4}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{color:var(--bad)}
+.btn.sm{padding:2px 8px;font-size:12px}
+.btn:disabled{opacity:.5;cursor:default}
+.muted{color:var(--muted)}.small{font-size:11.5px}
+.hint{font-size:12px;color:var(--muted);margin-top:2px}
+.chips{display:flex;flex-direction:column;gap:4px;min-height:24px}
+.chip{display:flex;align-items:center;gap:8px;background:var(--chip);border:1px solid var(--chipbd);border-radius:5px;padding:3px 6px;font-size:12px}
+.chip code{font-weight:600}.chip .t{flex:1;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip button{border:0;background:none;color:var(--bad);font-weight:700;cursor:pointer;font-size:14px}
+.badge{display:inline-block;font-size:10px;font-weight:700;padding:1px 5px;border-radius:3px;background:#e4e7ee;color:#3b4256;min-width:62px;text-align:center}
+.badge.rem{background:#fde7d5;color:#97450b}.badge.ins{background:#dcf3e4;color:#17663a}.badge.tst{background:#e3e8fb;color:#2b3f99}
+.tasklist{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:5px}
+.task{display:flex;gap:8px;align-items:center;padding:4px 7px;border-bottom:1px solid var(--line2);font-size:12px;cursor:pointer}
+.task:hover{background:var(--hover)}.task code{white-space:nowrap}.task .t{flex:1}
+.task.sel{background:var(--sel)}
+#preview{position:sticky;top:10px;width:100%;height:calc(100vh - 150px);min-height:560px;border:1px solid var(--line);border-radius:8px;background:#525659}
+table.tbl{width:100%;border-collapse:collapse;background:var(--card);font-size:12px}
+table.tbl th{background:var(--th);text-align:left;padding:6px;border-bottom:1px solid var(--line);position:sticky;top:0}
+table.tbl td{padding:5px 6px;border-bottom:1px solid var(--line2);vertical-align:top}
+table.tbl tr.void td{color:var(--muted);text-decoration:line-through}
+table.tbl tr.void td.st{text-decoration:none;color:var(--bad);font-weight:700}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+#toast{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px;z-index:50}
+.toast{background:var(--navy);color:#fff;padding:10px 14px;border-radius:7px;box-shadow:0 4px 16px rgba(0,0,0,.25);max-width:420px}
+#syncBanner{display:none;margin:12px 16px 0;padding:10px 14px;border:1px solid var(--bad);border-radius:8px;background:var(--warnbg);color:var(--text);font-size:13px}#syncBanner b{color:var(--bad)}#syncBanner ul{margin:6px 0 0 18px;padding:0}
+.toast.err{background:var(--bad)}.toast.ok{background:var(--ok)}
+.toast a{color:#fff;font-weight:700}
+#overlay{position:fixed;inset:0;background:rgba(20,26,44,.72);display:none;align-items:center;justify-content:center;z-index:40}
+#overlay .box{background:var(--card);border-radius:10px;padding:24px 28px;max-width:560px}
+#overlay h2{margin:0 0 8px;color:var(--navy)}
+.sigthumb{height:34px;max-width:140px;object-fit:contain;border:1px solid var(--line);background:#fff}
+.kv{display:grid;grid-template-columns:140px 1fr;gap:3px 10px;font-size:12px}
+details summary{cursor:pointer;font-weight:600;color:var(--navy2);margin:6px 0}
+.warn{background:var(--warnbg);border:1px solid var(--warnbd);padding:7px 10px;border-radius:6px;font-size:12px;margin-bottom:8px}
+</style>
+<script src="jspdf.umd.min.js"></script>
+<script src="assets.js"></script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1b2440">
+</head>
+<body>
+<header>
+  <img id="hdrLogo" alt="Fleet Air">
+  <span class="title">EASA Form 1 Generator</span>
+  <span class="sp"></span>
+  <span class="small">Aircraft</span>
+  <select id="projSel"></select>
+  <span id="ammPill" class="pill">AMM</span>
+  <span id="fsPill" class="pill bad">Folder: not connected</span>
+</header>
+<nav>
+  <button data-tab="t_new" class="on">New Form 1</button>
+  <button data-tab="t_queue">Queue <span class="cnt" id="qCnt">0</span></button>
+  <button data-tab="t_log">Log <span class="cnt" id="logCnt">0</span></button>
+  <button data-tab="t_set">Settings</button>
+</nav>
+<main>
+<div id="updBanner" style="display:none;gap:10px;align-items:center;margin:12px 16px 0;padding:8px 14px;border:1px solid var(--accent);border-radius:8px;background:var(--chip);font-size:13px"></div>
+<div id="syncBanner"></div>
+<!-- ================= NEW FORM 1 ================= -->
+<section id="t_new" class="tab on">
+ <div class="grid2">
+  <div>
+   <div class="card">
+    <h3>Unit (blocks 6 - 11)</h3>
+    <div id="queueNote" class="warn" style="display:none"></div>
+    <div class="row">
+      <div class="f" style="flex:1.5"><label>8. Part No.</label><input id="f_pn" class="up big" placeholder="P/N or IPD ref" autocomplete="off"></div>
+      <div class="f" style="flex:1.2"><label>10. Serial No.</label><input id="f_sn" class="up big" placeholder="S/N" autocomplete="off"></div>
+      <div class="f" style="flex:.45"><label>9. Qty (e.a.)</label><input id="f_qty" class="big" type="number" min="1" value="1"></div>
+    </div>
+    <div id="pnInfo" class="hint"></div>
+    <div id="pnTasks"></div>
+    <div class="row" style="margin-top:8px">
+      <div class="f"><label>7. Description <span id="descSrc" class="muted"></span></label><input id="f_desc" class="up" readonly placeholder="filled from AMM, can be edited"></div>
+    </div>
+    <div class="fixed"><span>11. Status/Work: <b>Inspected / Tested</b></span><span>Removed as: <b>serviceable</b></span></div>
+   </div>
+
+   <div class="card">
+    <h3>Component status (block 12)</h3>
+    <div class="row">
+      <div class="f"><label>TSN</label><input id="f_ctsn" class="up" value="UNK"></div>
+      <div class="f"><label>CSN</label><input id="f_ccsn" class="up" value="UNK"></div>
+      <div class="f"><label>TSO</label><input id="f_ctso" class="up" value="UNK"></div>
+      <div class="f"><label>CSO</label><input id="f_ccso" class="up" value="UNK"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label>Airworthiness tasks statement</label><input id="f_aw" value="No Airworthiness task due"></div>
+    </div>
+   </div>
+
+   <div class="card">
+    <h3>AMM references (IAW)</h3>
+    <div class="chips" id="refChips"></div>
+    <details id="manualBox" style="margin-top:8px"><summary class="small">Unit not linked in the IPD: find the removal task manually</summary>
+      <div class="row" style="margin-top:6px"><div class="f"><input id="ammQ" placeholder="task code, ATA or words"></div></div>
+      <div class="tasklist" id="ammRes"></div>
+    </details>
+   </div>
+
+   <div class="card">
+    <h3>Remarks (block 12)</h3>
+    <label class="small"><input type="checkbox" id="f_manual" style="width:auto"> Edit remarks manually</label>
+    <textarea id="f_remarks" rows="4" readonly style="margin-top:6px"></textarea>
+   </div>
+
+   <div class="card">
+    <h3>Release (block 14)</h3>
+    <div class="row">
+      <div class="f" style="flex:2"><label>14b/14d. Certifying engineer</label><select id="f_eng"></select></div>
+      <div class="f"><label>14e. Date</label><input id="f_date" type="date"></div>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="btn ok" id="btnIssue">Issue &amp; save Form 1</button>
+      <button class="btn" id="btnClear">Clear item</button>
+      <span class="muted small" id="nextNo"></span><span id="lastPdf"></span>
+    </div>
+   </div>
+  </div>
+  <div>
+   <iframe id="preview" title="Preview"></iframe>
+  </div>
+ </div>
+</section>
+
+<!-- ================= QUEUE ================= -->
+<section id="t_queue" class="tab">
+ <div class="card">
+  <h3>Add items from a list</h3>
+  <div class="hint" style="margin-bottom:6px">Copy rows from Excel and paste below. Column order: <b>P/N | S/N | Qty</b> (Qty optional). Description is taken from the AMM. Header rows are skipped.</div>
+  <textarea id="qPaste" rows="6" placeholder="P/N	S/N	Qty"></textarea>
+  <div class="toolbar" style="margin-top:8px"><button class="btn pri" id="qAdd">Add to queue</button><button class="btn danger" id="qClear">Clear queue</button></div>
+ </div>
+ <div class="card"><h3>Release the whole queue</h3>
+  <div class="hint" style="margin-bottom:6px">For the certifying engineer: open the review PDF, check all certificates, then release them with one confirmation. Items without a description or an AMM task are not included.</div>
+  <div class="toolbar"><select id="qEng" style="max-width:340px"></select><button class="btn" id="qReview">1. Review all (PDF)</button><button class="btn pri" id="qIssueAll" disabled>2. Sign and issue all</button><span class="muted small" id="qBatchInfo"></span></div>
+ </div>
+ <div class="card"><h3>Queue (shared, stored in config/queue.json)</h3><div id="qTable"></div></div>
+</section>
+
+<!-- ================= LOG ================= -->
+<section id="t_log" class="tab">
+ <div class="card">
+  <div class="toolbar">
+   <input id="logQ" placeholder="Search number, P/N, S/N, description..." style="max-width:320px">
+   <select id="logProj" style="max-width:220px"></select>
+   <span class="sp" style="flex:1"></span>
+   <button class="btn" id="btnReload">Reload</button>
+   <button class="btn" id="btnCsv">Export CSV</button>
+   <button class="btn pri" id="btnLogPdf">Print log (FAI.145-14) PDF</button>
+  </div>
+  <div style="max-height:calc(100vh - 210px);overflow:auto" id="logTable"></div>
+ </div>
+</section>
+
+<!-- ================= SETTINGS ================= -->
+<section id="t_set" class="tab">
+ <div class="grid2">
+  <div>
+   <div class="card">
+    <h3>Aircraft</h3>
+    <div class="row"><div class="f"><label>Aircraft</label><select id="sp_sel"></select></div><div class="f" style="flex:0;justify-content:flex-end"><button class="btn sm" id="sp_new">New aircraft</button></div></div>
+    <div class="row"><div class="f"><label>Aircraft ID (short)</label><input id="sp_id"></div><div class="f"><label>Customer</label><input id="sp_customer"></div></div>
+    <div class="row"><div class="f"><label>5. Work Order/Contract/Invoice</label><input id="sp_wo"></div></div>
+    <div class="row"><div class="f"><label>Aircraft type (text)</label><input id="sp_acType"></div><div class="f"><label>AMM database</label><select id="sp_amm"></select></div></div>
+    <div class="row"><div class="f"><label>Registration</label><input id="sp_reg" class="up"></div><div class="f"><label>MSN</label><input id="sp_msn"></div></div>
+    <div class="row"><div class="f"><label>Aircraft TSN</label><input id="sp_tsn"></div><div class="f"><label>Aircraft CSN</label><input id="sp_csn"></div></div>
+    <div class="row"><div class="f"><label>AMM revision text (empty = automatic from database)</label><input id="sp_rev" placeholder="automatic"></div></div>
+    <button class="btn pri" id="sp_save">Save aircraft</button>
+   </div>
+   <div class="card">
+    <h3>Organisation and form</h3>
+    <div class="row"><div class="f"><label>1. Approving Competent Authority/Country</label><input id="s_authority"></div></div>
+    <div class="row"><div class="f"><label>4. Organisation name and address</label><input id="s_org"></div></div>
+    <div class="row"><div class="f"><label>14c. Approval Ref.</label><input id="s_appr"></div><div class="f"><label>Date format (13e/14e)</label><select id="s_datefmt"><option value="dmy3">21 NOV 2026 (dd mmm yyyy)</option><option value="dmy">21.11.2026</option></select></div></div>
+    <div class="row"><div class="f"><label>Tracking number prefix</label><input id="s_prefix"></div><div class="f"><label>Digits</label><input id="s_digits" type="number" min="1" max="8"></div><div class="f"><label>Start from (if no earlier records)</label><input id="s_start" type="number" min="1"></div></div>
+    <div class="row"><div class="f"><label>Form 1 footer</label><input id="s_footer"></div><div class="f"><label>Log footer</label><input id="s_logfooter"></div></div>
+    <button class="btn pri" id="s_save">Save settings</button>
+   </div>
+  </div>
+  <div>
+   <div class="card">
+    <h3>Certifying engineers and signatures</h3>
+    <div class="hint" style="margin-bottom:8px">Put each engineer's signature as a PNG (transparent background is best) into the <b>signatures</b> folder, then pick it here. A PIN is optional: if set, the signature is only applied after the engineer enters it.</div>
+    <div id="engTable"></div>
+    <div class="row" style="margin-top:10px">
+      <div class="f"><label>Name (as printed in 14d)</label><input id="e_name" placeholder="NAME SURNAME"></div>
+      <div class="f"><label>Authorisation No.</label><input id="e_auth" placeholder="FAI.MNT-xxx"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label>Valid to</label><input id="e_valid" type="date"></div>
+      <div class="f"><label>Aircraft types (scope)</label><input id="e_types" placeholder="ATR42, ATR72"></div>
+    </div>
+    <div class="row">
+      <div class="f"><label>Signature file</label><select id="e_sig"></select></div>
+      <div class="f"><label>PIN (optional)</label><input id="e_pin" type="password" autocomplete="new-password"></div>
+    </div>
+    <div class="toolbar"><button class="btn pri" id="e_add">Add / update engineer</button><button class="btn" id="e_refresh">Rescan signatures folder</button></div>
+   </div>
+   <div class="card">
+    <h3>AMM databases</h3>
+    <div id="ammInfo" class="kv"></div>
+    <div class="hint" style="margin-top:8px">Built from ATRnavX "Line Maintenance" XML with tools/build_amm_db.py. To add ATR 72, build data/amm_ATR72.js the same way; it appears here automatically.</div>
+   </div>
+   <div class="card">
+    <h3>Program folder</h3>
+    <div class="kv"><span>Connected folder</span><span id="fsName">-</span></div>
+    <div class="kv"><span>Workstation</span><span id="stName" class="notr">-</span></div>
+    <div class="toolbar" style="margin-top:8px"><button class="btn" id="btnChangeFolder">Connect another folder</button> <button class="btn" id="btnStation">Rename workstation</button> <button class="btn" id="btnSyncCheck">Check sync and numbering</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="footer"></footer>
+<div id="overlay"><div class="box">
+  <h2>Connect the program folder</h2>
+  <p id="ovText">Select the <b>EASA FORM 1 GENERATOR</b> folder (the one with the start shortcut; the program uses its <b>_app</b> subfolder). Everything is saved there, so all PCs with access to the shared folder see the same log.</p>
+  <p class="small" style="color:var(--warn)">Do not select a whole drive or a parent folder such as PART 145: the browser blocks them ("contains system files"). Open the folders down to EASA FORM 1 GENERATOR and select that folder.</p>
+  <div class="toolbar"><button class="btn pri" id="ovReconnect" style="display:none">Reconnect</button><button class="btn" id="ovPick">Choose folder...</button></div>
+  <p class="small muted">Works in Microsoft Edge or Google Chrome. When the browser asks, allow editing of files.</p>
+</div></div>
+<div id="toast"></div>
+
+<script>
+"use strict";
+/* ====================================================================== */
+/*  Helpers                                                               */
+/* ====================================================================== */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+function toast(html, cls = "", ms = 5000) {
+  const t = document.createElement("div"); t.className = "toast " + cls; t.innerHTML = html;
+  $("#toast").appendChild(t); setTimeout(() => t.remove(), ms);
+}
+function debounce(fn, ms) { let h; return (...a) => { clearTimeout(h); h = setTimeout(() => fn(...a), ms); }; }
+function todayISO() { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+function fmtDate(iso, fmt) {
+  if (!iso) return "";
+  const [y, m, d] = iso.split("-");
+  return fmt === "dmy" ? `${d}.${m}.${y}` : `${d} ${MON[+m - 1]} ${y}`;
+}
+async function sha256(s) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, "0")).join("");
+}
+const fileSafe = id => String(id).replace(/[\/\\:*?"<>|\s]+/g, "-");
+
+/* ====================================================================== */
+/*  State                                                                 */
+/* ====================================================================== */
+const DEFAULT_SETTINGS = {
+  authority: "Ministry of Technology and Industry of Hungary",
+  org: "Fleet Air International Ltd., 2220, Vecses, Fo ut, 218",
+  approvalRef: "HU.145.0109",
+  trackPrefix: "LS/ATR", trackDigits: 5, trackStart: 234,
+  dateFmt: "dmy3",
+  footer: "Form FAI.145-13 Rev. 0 dated 15.12.2025",
+  logFooter: "Form FAI.145-14 Rev. 0 dated 15.12.2025",
+  activeProject: "EXAMPLE",
+  projects: [{
+    id: "EXAMPLE", customer: "CUSTOMER", wo: "WO-0000",
+    acType: "ATR 42-320", amm: "ATR42", reg: "XX-XXX", msn: "000",
+    tsn: "", csn: "", rev: ""
+  }]
+};
+const S = { root: null, settings: null, engineers: [], queue: [], records: [], sigFiles: [], sigCache: {}, refs: [], queueId: null, lastPdfUrl: null };
+const DBS = {};  // AMM databases, read from <folder>/data/amm_*.js after the folder is connected (1.9)
+
+/* ====================================================================== */
+/*  IndexedDB (remembers the folder handle on this PC)                    */
+/* ====================================================================== */
+function idb() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open("easa-f1-generator", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("kv");
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  });
+}
+async function kvGet(k) { const db = await idb(); return new Promise(res => { const q = db.transaction("kv").objectStore("kv").get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); }); }
+async function kvSet(k, v) { const db = await idb(); return new Promise(res => { const tx = db.transaction("kv", "readwrite"); tx.objectStore("kv").put(v, k); tx.oncomplete = () => res(); tx.onerror = () => res(); }); }
+
+/* ====================================================================== */
+/*  File system (program folder)                                          */
+/* ====================================================================== */
+async function getDir(path, create = true) {
+  let d = S.root;
+  for (const p of path.split("/").filter(Boolean)) d = await d.getDirectoryHandle(p, { create });
+  return d;
+}
+async function getFileH(path, create) {
+  const parts = path.split("/"); const name = parts.pop();
+  const d = await getDir(parts.join("/"), create);
+  return d.getFileHandle(name, { create });
+}
+async function readText(path) {
+  try { const fh = await getFileH(path, false); return await (await fh.getFile()).text(); }
+  catch (e) { if (e.name === "NotFoundError" || e.name === "TypeError") return null; throw e; }
+}
+async function readJSON(path, def) {
+  const t = await readText(path);
+  if (t == null || !t.trim()) return def;
+  try { return JSON.parse(t); } catch (e) { toast("Cannot read " + esc(path) + " (damaged file)", "err", 9000); return def; }
+}
+async function writeFile(path, data) {
+  const fh = await getFileH(path, true);
+  const w = await fh.createWritable(); await w.write(data); await w.close();
+}
+const writeJSON = (path, o) => writeFile(path, JSON.stringify(o, null, 2));
+async function removeFile(path) {
+  const parts = path.split("/"); const name = parts.pop();
+  try { const d = await getDir(parts.join("/"), false); await d.removeEntry(name); return true; } catch (e) { return false; }
+}
+async function exists(path) { try { await getFileH(path, false); return true; } catch (e) { return false; } }
+async function listFiles(path) {
+  const d = await getDir(path, true); const out = [];
+  for await (const [n, h] of d.entries()) if (h.kind === "file") out.push(n);
+  return out.sort();
+}
+async function readFileObj(path) { const fh = await getFileH(path, false); return fh.getFile(); }
+async function appendActivity(line) {
+  const p = "log/activity.log";
+  const old = (await readText(p)) || "";
+  await writeFile(p, old + new Date().toISOString() + "  " + line + "\r\n");
+}
+
+/* ---- Workstations and sync protection (1.6) ----
+   Several PCs work on the same Nextcloud folder. Each PC has a workstation name (localStorage f1_station)
+   and writes only its own file config/stations/<name>.json, so these files never conflict.
+   Before an issue the app warns if another workstation issued less than STATION_WINDOW_MIN minutes ago
+   (its records may not be synced yet), and it scans the folder for Nextcloud conflict copies and duplicate numbers. */
+const STATION_WINDOW_MIN = 10;
+const stationName = () => localStorage.getItem("f1_station") || "";
+const stationFile = n => "config/stations/" + n.replace(/[^A-Za-z0-9 _.-]/g, "_").trim() + ".json";
+function askStation(force) {
+  let s = stationName();
+  if (s && !force) return s;
+  const v = (prompt("Name of this workstation (shown in the log and to other PCs), e.g. ERA OFFICE or HANGAR LAPTOP:", s || "") || "").trim().toUpperCase();
+  if (v) s = v; else if (!s) s = "PC-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  localStorage.setItem("f1_station", s);
+  if ($("#stName")) $("#stName").textContent = s;
+  return s;
+}
+async function readStations() {
+  const out = [];
+  try { for (const n of await listFiles("config/stations")) if (n.endsWith(".json")) { const j = await readJSON("config/stations/" + n, null); if (j && j.station) out.push(j); } } catch (e) {}
+  return out;
+}
+async function touchStation(lastNo) {
+  const me = stationName(); if (!me) return;
+  const f = stationFile(me); const old = (await readJSON(f, null)) || {};
+  await writeJSON(f, Object.assign(old, { station: me, seenAt: new Date().toISOString() }, lastNo ? { lastNo, lastIssueAt: new Date().toISOString() } : {}));
+}
+async function recentOtherIssues() {
+  const me = stationName(), now = Date.now();
+  return (await readStations()).filter(s => s.station !== me && s.lastIssueAt && now - Date.parse(s.lastIssueAt) < STATION_WINDOW_MIN * 60000);
+}
+async function syncCheck() {
+  const issues = [];
+  for (const dir of ["records", "issued", "log", "config", "config/stations"]) {
+    let files = []; try { files = await listFiles(dir); } catch (e) {}
+    for (const n of files) if (/conflict/i.test(n)) issues.push(`Nextcloud conflict copy: ${dir}/${n}`);
+  }
+  const seen = {};
+  for (const r of S.records) { (seen[r.id] = seen[r.id] || []).push(r._file); }
+  for (const id in seen) if (seen[id].length > 1) issues.push(`Number ${id} is used by ${seen[id].length} records: ${seen[id].join(", ")}`);
+  S.syncIssues = issues;
+  const b = $("#syncBanner");
+  if (issues.length) {
+    b.innerHTML = `<b>Sync / numbering problem found.</b> Do not issue new certificates until it is sorted out: open the files below, keep the correct one, void or delete the duplicate.<ul>${issues.map(i => "<li>" + esc(i) + "</li>").join("")}</ul>`;
+    b.style.display = "block";
+  } else { b.style.display = "none"; b.innerHTML = ""; }
+  return issues;
+}
+
+// The program files live in the "_app" subfolder; if the user picked the parent folder, go one level down.
+async function resolveRoot(h) {
+  try { const sub = await h.getDirectoryHandle("_app"); await sub.getDirectoryHandle("data"); return sub; } catch (e) { return h; }
+}
+async function initStorage() {
+  if (!window.showDirectoryPicker) {
+    $("#ovText").innerHTML = "This browser cannot save files from a local page. Please open <b>EASA_Form1_Generator.html</b> in <b>Microsoft Edge</b> or <b>Google Chrome</b>.";
+    $("#ovPick").style.display = "none"; $("#overlay").style.display = "flex"; return;
+  }
+  const h = await kvGet("root");
+  if (h) {
+    try {
+      const p = await h.queryPermission({ mode: "readwrite" });
+      if (p === "granted") { S.root = await resolveRoot(h); if (S.root !== h) await kvSet("root", S.root); return afterConnect(); }
+    } catch (e) {}
+    $("#ovReconnect").style.display = ""; $("#ovReconnect").textContent = "Reconnect to \"" + h.name + "\"";
+    $("#ovReconnect").onclick = async () => {
+      if ((await h.requestPermission({ mode: "readwrite" })) === "granted") { S.root = await resolveRoot(h); await kvSet("root", S.root); afterConnect(); }
+    };
+  }
+  $("#overlay").style.display = "flex";
+}
+async function pickFolder() {
+  let h;
+  try { h = await window.showDirectoryPicker({ id: "easa-f1", mode: "readwrite" }); } catch (e) { return; }
+  h = await resolveRoot(h);
+  let ok = false; try { await h.getDirectoryHandle("data"); ok = true; } catch (e) {}
+  if (!ok && !confirm("Folder \"" + h.name + "\" has no \"data\" subfolder, so it does not look like the program folder. Use it anyway?")) return;
+  await kvSet("root", h); S.root = h; afterConnect();
+}
+/* AMM databases are not part of the program files (ATR licensed data): since 1.9 they are read from the
+   connected folder (data/amm_*.js) for both the web version and the local file version. */
+async function loadAmmFromFolder() {
+  for (const k of Object.keys(DBS)) delete DBS[k];
+  window.AMM_DB = {};
+  let names = []; try { names = (await listFiles("data")).filter(n => /^amm_.+\.js$/i.test(n)).sort(); } catch (e) {}
+  for (const n of names) {
+    try { const t = await readText("data/" + n); if (t) new Function(t)(); } catch (e) { toast("AMM database " + esc(n) + " could not be read: " + esc(e.message), "err", 8000); }
+  }
+  Object.assign(DBS, window.AMM_DB || {});
+  if (!Object.keys(DBS).length) toast("No AMM database found in the folder (data/amm_*.js)", "err", 8000);
+}
+async function afterConnect() {
+  $("#overlay").style.display = "none";
+  await loadAmmFromFolder();
+  for (const d of ["config", "records", "issued", "signatures", "log"]) await getDir(d, true);
+  const st = await readJSON("config/settings.json", null);
+  S.settings = Object.assign({}, JSON.parse(JSON.stringify(DEFAULT_SETTINGS)), st || {});
+  if (!st) await writeJSON("config/settings.json", S.settings);
+  S.engineers = await readJSON("config/engineers.json", []);
+  S.queue = await readJSON("config/queue.json", []);
+  await scanSignatures();
+  await loadRecords();
+  $("#fsPill").className = "pill ok"; $("#fsPill").textContent = "Folder: " + S.root.name;
+  $("#fsName").textContent = S.root.name;
+  askStation(false); $("#stName").textContent = stationName();
+  await getDir("config/stations", true); await touchStation();
+  renderAll();
+  await syncCheck();
+}
+
+/* ====================================================================== */
+/*  AMM database                                                          */
+/* ====================================================================== */
+function curProject() { const st = S.settings; return st.projects.find(p => p.id === st.activeProject) || st.projects[0]; }
+function curDB() { const p = curProject(); return p && DBS[p.amm]; }
+function revText(p) {
+  if (p.rev) return p.rev;
+  const db = DBS[p.amm]; if (!db || !db.revdate) return "";
+  const r = db.revdate; return `REV:${db.rev} DATE ${r.slice(6, 8)} ${MON[+r.slice(4, 6) - 1]} ${r.slice(2, 4)}`;
+}
+function taskInfo(db, code) {
+  if (!db._idx) { db._idx = {}; db.tasks.forEach((t, i) => db._idx[t[0]] = i); }
+  const i = db._idx[code]; return i == null ? null : db.tasks[i];
+}
+function infoCode(code) { return (code.split("-")[6] || "").slice(0, 3); }
+function badge(code) {
+  const ic = infoCode(code);
+  if (ic === "520") return '<span class="badge rem">REMOVAL</span>';
+  if (ic === "720") return '<span class="badge ins">INSTALL</span>';
+  if (/^[23]/.test(ic)) return '<span class="badge tst">' + ic + "</span>";
+  return '<span class="badge">' + ic + "</span>";
+}
+function pairOf(code) {
+  const ic = infoCode(code); const db = curDB(); if (!db) return null;
+  const other = ic === "520" ? "720" : ic === "720" ? "520" : null; if (!other) return null;
+  const parts = code.split("-"); parts[6] = other + parts[6].slice(3);
+  const c = parts.join("-"); return taskInfo(db, c) ? c : null;
+}
+const taskKey = c => c.split("-").slice(0, 6).join("-");
+function removalOf(code) { return infoCode(code) === "520" ? code : (pairOf(code) || code); }
+/* "Removal of the LH (RH) Navigation Light Lamp - with Engine Removed" -> "NAVIGATION LIGHT LAMP" */
+function descFromTitle(title) {
+  let t = String(title || "").replace(/^(Removal|Installation)\s+of\s+(the\s+)?/i, "");
+  t = t.replace(/\s+-\s+.*$/, "").replace(/\b(LH|RH)\s*\((LH|RH)\)\s*/ig, "").replace(/^(the\s+)/i, "").trim();
+  const m = t.match(/^(.+?)\s+(from|on|in|at)\s+/i);
+  if (m && m[1].split(/\s+/).length >= 2) t = m[1];
+  return t.toUpperCase();
+}
+/* Description: filled from the AMM but always editable (e.g. consumables, nearest IPD match).
+   Once the user edits it, automatic updates do not overwrite it until the P/N changes. */
+function setDesc(v, src, editable, force) {
+  if (S.descManual && !force) return;
+  $("#f_desc").value = v || ""; $("#f_desc").readOnly = false;
+  $("#descSrc").textContent = src ? "(" + src + ")" : "";
+}
+function setPosition(code) {
+  const db = curDB(); const rem = removalOf(code); const ins = pairOf(rem);
+  S.refs = [rem, ins].filter((c, i, a) => c && a.indexOf(c) === i);
+  const t = taskInfo(db, rem) || taskInfo(db, code);
+  if (t) setDesc(descFromTitle(t[1]), "from AMM task", false);
+  renderRefs(); renderPositions(); refreshRemarks();
+}
+function renderRefs() {
+  const db = curDB();
+  $("#refChips").innerHTML = S.refs.length ? S.refs.map((c, i) => {
+    const t = db && taskInfo(db, c);
+    return `<div class="chip">${badge(c)}<code>${esc(c)}</code><span class="t" title="${esc(t ? t[1] : "")}">${esc(t ? t[1] : "not in database")}</span><button data-i="${i}" title="Remove">&times;</button></div>`;
+  }).join("") : '<span class="muted small">No AMM task yet. It is taken from the IPD after the P/N is entered.</span>';
+  $$("#refChips button").forEach(b => b.onclick = () => { S.refs.splice(+b.dataset.i, 1); renderRefs(); renderPositions(); refreshRemarks(); });
+  renderAmmResults();
+}
+function taskRow(t) {
+  const sel = S.refs.includes(t[0]) ? " sel" : "";
+  return `<div class="task${sel}" data-c="${esc(t[0])}" title="${esc(t[2])}">${badge(t[0])}<code>${esc(t[0])}</code><span class="t">${esc(t[1])}</span></div>`;
+}
+function renderAmmResults() {
+  const db = curDB(); const el = $("#ammRes");
+  const q = $("#ammQ").value.trim().toLowerCase();
+  if (!db || !q) { el.innerHTML = ""; el.style.display = "none"; return; }
+  el.style.display = "";
+  const words = q.split(/\s+/); const res = [];
+  for (const t of db.tasks) {
+    if (infoCode(t[0]) !== "520") continue;
+    const hay = (t[0] + " " + t[1] + " " + t[2]).toLowerCase();
+    if (words.every(w => hay.includes(w))) { res.push(t); if (res.length >= 150) break; }
+  }
+  el.innerHTML = res.length ? res.map(taskRow).join("") : '<div class="task muted">Nothing found.</div>';
+  el.querySelectorAll(".task").forEach(r => r.onclick = () => setPosition(r.dataset.c));
+}
+/* removal positions (one per AMM task) for a P/N.
+   level 1: task spares point to this IPD item; level 2: to the same IPD figure; level 3: removal tasks of the same ATA (not linked) */
+function positionsFor(pn) {
+  const db = curDB(); const p = db && db.parts[pn]; if (!p) return [];
+  const build = (idx) => { const seen = {}, out = []; for (const i of idx) { const rem = removalOf(db.tasks[i][0]); const k = taskKey(rem); if (seen[k]) continue; seen[k] = 1; out.push(taskInfo(db, rem) || db.tasks[i]); } return out; };
+  let out = build(p[3] || []); if (out.length) { out.level = 1; return out; }
+  out = build(p[4] || []); if (out.length) { out.level = 2; return out; }
+  const atas = [...new Set(p[2].map(i => db.figs[i][0].split("-").slice(0, 3).join("-")))];
+  out = db.tasks.filter(t => infoCode(t[0]) === "520" && atas.some(a => t[0].startsWith("ATR-A-" + a + "-")));
+  out.level = 3; return out;
+}
+function renderPositions() {
+  const box = $("#pnTasks"); const pos = S.positions || [];
+  if (!pos.length || (pos.length === 1 && pos.level < 3)) { box.innerHTML = ""; return; }
+  const head = pos.level === 3 ? `No AMM task is linked to this P/N in the IPD. Removal tasks in the same ATA section, select the right one:`
+    : pos.level === 2 ? `Tasks linked to the same IPD figure. Select where the unit was removed from:`
+    : `This P/N is fitted in ${pos.length} positions. Select where the unit was removed from:`;
+  box.innerHTML = `<div class="small" style="margin-top:6px"><b>${head}</b></div>` +
+    pos.map(t => `<div class="pos${S.refs.includes(t[0]) ? " sel" : ""}" data-c="${esc(t[0])}">${badge(t[0])}<span class="t">${esc(t[1])}</span><code class="small muted">${esc(taskKey(t[0]).slice(6))}</code></div>`).join("");
+  box.querySelectorAll(".pos").forEach(r => r.onclick = () => setPosition(r.dataset.c));
+}
+const IPD_REF = /^\d{2}-\d{2}-\d{2}-\d{2}[A-Z]?-\d{3}[A-Z]?$/;
+const normPn = x => String(x || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+/* resolves what was typed (P/N in any spelling, or IPD reference from the harvest list) to IPD part numbers */
+function resolvePn(raw) {
+  const db = curDB(); raw = raw.trim().toUpperCase();
+  if (!db || !raw) return { pns: [] };
+  if (db.parts[raw]) return { pns: [raw] };
+  if (IPD_REF.test(raw)) {
+    const pns = db.csn[raw] || db.csn[raw.replace(/[A-Z]$/, "")] || db.csn[raw.replace(/^(\d\d-\d\d-\d\d-\d\d)[A-Z]/, "$1")] || [];
+    return { pns, via: "ref" };
+  }
+  if (!db._norm) { db._norm = {}; for (const k in db.parts) (db._norm[normPn(k)] = db._norm[normPn(k)] || []).push(k); }
+  return { pns: db._norm[normPn(raw)] || [], via: "norm" };
+}
+function pnLookup(auto, fallbackDesc) {
+  const db = curDB(); const typed = $("#f_pn").value.trim().toUpperCase();
+  const info = $("#pnInfo");
+  const r = resolvePn(typed); let pn = typed; let note = "";
+  if (r.pns.length === 1 && r.pns[0] !== typed) {
+    pn = r.pns[0]; $("#f_pn").value = pn;
+    note = r.via === "ref" ? `IPD ref ${esc(typed)} = P/N <b>${esc(pn)}</b>. ` : `P/N corrected to the IPD spelling: <b>${esc(pn)}</b>. `;
+  }
+  if (pn !== S.lastPn) { S.refs = []; S.lastPn = pn; S.descManual = false; setDesc(fallbackDesc || "", "", false, true); }
+  S.positions = [];
+  if (!db || !pn) { info.innerHTML = ""; renderPositions(); renderRefs(); refreshRemarks(); return; }
+  if (r.pns.length > 1) {
+    info.innerHTML = `${r.via === "ref" ? "IPD ref" : "P/N"} ${esc(typed)} matches several part numbers: ` + r.pns.map(x => `<button class="btn sm pnpick" data-pn="${esc(x)}">${esc(x)}</button>`).join(" ");
+    info.querySelectorAll(".pnpick").forEach(b => b.onclick = () => { $("#f_pn").value = b.dataset.pn; pnLookup(true); });
+    setDesc("", "", false); renderPositions(); renderRefs(); refreshRemarks(); return;
+  }
+  const p = db.parts[pn];
+  if (!p) {
+    info.innerHTML = `<span style="color:var(--warn)">${r.via === "ref" ? "IPD ref" : "P/N"} not found in the ${esc(db.type)} IPD (vendor items such as engines, propellers and landing gears are not in it). Type the description and find the removal task below.</span>`;
+    if (!S.refs.length) setDesc($("#f_desc").value || fallbackDesc || "", "P/N not in IPD: type it", true);
+    $("#manualBox").open = true;
+  } else {
+    const figs = p[2].map(i => db.figs[i]);
+    info.innerHTML = note + `IPD: ${figs.map(f => esc(f[0] + " " + f[1])).join("; ") || "-"}`;
+    S.positions = positionsFor(pn);
+    if (S.positions.length === 1 && S.positions.level < 3 && auto && !S.refs.length) { setPosition(S.positions[0][0]); info.innerHTML = note + info.innerHTML.slice(note.length); return; }
+    if (!S.positions.length) {
+      info.innerHTML += `<br><span style="color:var(--warn)">No AMM removal task found for this P/N. Find it below.</span>`;
+      if (!S.refs.length) setDesc($("#f_desc").value || fallbackDesc || p[0], "IPD keyword: check", true);
+      $("#manualBox").open = true;
+    } else if (!S.refs.length) setDesc("", "select the task", false);
+  }
+  renderPositions(); renderRefs(); refreshRemarks();
+}
+
+/* ====================================================================== */
+/*  Form data                                                             */
+/* ====================================================================== */
+const FIXED = { status: "Inspected / Tested", removedAs: "serviceable", unit: "e.a." };
+function buildRemarks(f, p) {
+  const refs = f.refs.length ? `IAW: ${f.refs.join("; ")}` : "IAW: ";
+  const rv = revText(p);
+  return `${f.desc || "<DESCRIPTION>"} was removed as ${f.removedAs} from Aircraft ${p.acType} Reg. ${p.reg} MSN ${p.msn} TSN:${p.tsn} CSN:${p.csn}. ` +
+    `Component status: TSN:${f.ctsn} CSN:${f.ccsn} TSO:${f.ctso} CSO:${f.ccso}. ${f.aw}${f.aw && !/[.]$/.test(f.aw) ? "." : ""} ${refs}${rv ? " " + rv : ""}.`;
+}
+function collect() {
+  const v = id => $("#" + id).value.trim();
+  const f = {
+    desc: v("f_desc").toUpperCase(), pn: v("f_pn").toUpperCase(), sn: v("f_sn").toUpperCase(),
+    qty: v("f_qty") || "1", unit: FIXED.unit, status: FIXED.status, removedAs: FIXED.removedAs,
+    ctsn: v("f_ctsn").toUpperCase() || "UNK", ccsn: v("f_ccsn").toUpperCase() || "UNK",
+    ctso: v("f_ctso").toUpperCase() || "UNK", ccso: v("f_ccso").toUpperCase() || "UNK",
+    aw: v("f_aw"), refs: S.refs.slice(), engId: v("f_eng"), date: v("f_date"), manual: $("#f_manual").checked
+  };
+  f.remarks = f.manual ? $("#f_remarks").value.trim() : buildRemarks(f, curProject());
+  return f;
+}
+function refreshRemarks() {
+  if (!S.settings) return;
+  if (!$("#f_manual").checked) $("#f_remarks").value = collect().remarks;
+  schedulePreview();
+}
+function clearItem() {
+  for (const id of ["f_pn", "f_sn"]) $("#" + id).value = "";
+  $("#f_qty").value = 1; for (const id of ["f_ctsn", "f_ccsn", "f_ctso", "f_ccso"]) $("#" + id).value = "UNK";
+  $("#f_manual").checked = false; $("#f_remarks").readOnly = true;
+  S.refs = []; S.lastPn = null; S.descManual = false; S.queueId = null; $("#queueNote").style.display = "none";
+  $("#ammQ").value = ""; $("#manualBox").open = false; pnLookup(false); $("#f_pn").focus();
+}
+function loadItem(it, queueId) {
+  clearItem();
+  $("#f_pn").value = it.pn || ""; $("#f_sn").value = it.sn || ""; $("#f_qty").value = it.qty || 1;
+  for (const k of ["ctsn", "ccsn", "ctso", "ccso"]) if (it[k]) $("#f_" + k).value = it[k];
+  if (it.aw) $("#f_aw").value = it.aw;
+  S.queueId = queueId || null;
+  if (queueId) { $("#queueNote").style.display = ""; $("#queueNote").textContent = "Loaded from the queue. It will be removed from the queue when the Form 1 is issued."; }
+  S.lastPn = (it.pn || "").toUpperCase(); S.refs = (it.refs || []).slice();
+  if (it.desc) { setDesc(it.desc, "copied", false, true); S.descManual = true; }
+  pnLookup(true, it.desc);
+  if (S.refs.length && it.desc) setDesc(it.desc, "copied", false);
+  switchTab("t_new");
+}
+
+/* ====================================================================== */
+/*  PDF: EASA Form 1                                                      */
+/* ====================================================================== */
+function newDoc(orientation) {
+  const d = new window.jspdf.jsPDF({ orientation, unit: "mm", format: "a4", compress: true });
+  d.addFileToVFS("Carlito-Regular.ttf", F1_ASSETS.carlito); d.addFont("Carlito-Regular.ttf", "Carlito", "normal");
+  d.addFileToVFS("Carlito-Bold.ttf", F1_ASSETS.carlitoBold); d.addFont("Carlito-Bold.ttf", "Carlito", "bold");
+  d.setFont("Carlito", "normal"); d.setLineHeightFactor(1.15);
+  return d;
+}
+function nextNumberCached() {
+  const st = S.settings; const pre = st.trackPrefix; let max = st.trackStart - 1;
+  for (const r of S.records) if (r.id.startsWith(pre)) { const n = parseInt(r.id.slice(pre.length), 10); if (n > max) max = n; }
+  return max + 1;
+}
+const fmtTrack = n => S.settings.trackPrefix + String(n).padStart(S.settings.trackDigits, "0");
+
+/* rec: {id, project:{...}, item:{desc,pn,qty,unit,sn,status}, remarks, engineer:{name}, date} ; opts: {sig:{data,w,h}, preview, voidStamp} */
+function buildForm1(rec, opts = {}) {
+  const st = S.settings, d = opts.doc ? (opts.doc.addPage("a4", "landscape"), opts.doc) : newDoc("landscape");
+  const L = 10, R = 287, F = "Carlito";
+  const lab = (t, x, y, sz = 9) => { d.setFont(F, "bold"); d.setFontSize(sz); d.text(t, x, y); };
+  const txt = (t, x, y, sz = 10, o = {}) => { d.setFont(F, o.bold ? "bold" : "normal"); d.setFontSize(sz); d.text(String(t ?? ""), x, y, o); };
+  const fit = (t, x, y, maxW, sz = 10, o = {}) => { // single line, shrink to fit, else wrap to 2 lines
+    t = String(t ?? ""); d.setFont(F, "normal"); let s = sz;
+    while (s > 6.5 && d.getStringUnitWidth(t) * s / d.internal.scaleFactor > maxW) s -= 0.5;
+    d.setFontSize(s);
+    if (d.getStringUnitWidth(t) * s / d.internal.scaleFactor > maxW) { const ls = d.splitTextToSize(t, maxW).slice(0, 2); d.text(ls, x, y - 1.6, o); }
+    else d.text(t, x, y, o);
+  };
+  const box = (x1, y1, x2, y2) => d.rect(x1, y1, x2 - x1, y2 - y1);
+  const cbox = (x, y, filled) => { d.setLineWidth(0.25); if (filled) d.rect(x, y, 3.4, 3.4, "F"); else d.rect(x, y, 3.4, 3.4); };
+
+  // grey area of block 13 (template shading)
+  d.setFillColor(191, 191, 191); d.rect(L, 94, 130, 52, "F"); d.setFillColor(0, 0, 0);
+  d.setDrawColor(0); d.setLineWidth(0.3);
+
+  // Row 1 (1, 2, 3)
+  box(L, 12, 95, 30); lab("1.Approving Competent Authority/Country:", L + 1.5, 16.5); fit(st.authority, L + 1.5, 25, 82, 10);
+  box(95, 12, 205, 30); txt("2. AUTHORISED RELEASE CERTIFICATE", 150, 19.5, 10, { align: "center", bold: true }); txt("EASA FORM 1", 150, 26, 10, { align: "center", bold: true });
+  box(205, 12, R, 30); lab("3. Form Tracking Number:", 207, 16.5); txt(rec.id, 207, 25.5, 11);
+  // Row 2 (4, 5)
+  box(L, 30, 205, 44); lab("4. Organisation name and Address:", L + 1.5, 34.5); fit(st.org, L + 1.5, 41, 190, 10);
+  box(205, 30, R, 44); lab("5. Work Order/Contract/Invoice:", 207, 34.5); fit(rec.project.wo, 207, 41, 78, 10);
+  // Row 3 (6 - 11)
+  const cols = [L, 38, 95, 135, 165, 205, R];
+  const heads = ["6. Item:", "7. Description:", "8. Part №:", "9. Qty.:", "10. Serial №:", "11. Status/Work:"];
+  const it = rec.item;
+  const vals = ["1.", it.desc, it.pn, `${it.qty} ${it.unit}`, it.sn, it.status];
+  for (let i = 0; i < 6; i++) {
+    box(cols[i], 44, cols[i + 1], 50); box(cols[i], 50, cols[i + 1], 60);
+    lab(heads[i], cols[i] + 1.5, 48.3);
+    const w = cols[i + 1] - cols[i] - 3;
+    if (i === 0) txt(vals[i], cols[i] + 1.5, 56.2, 10); else fit(vals[i], (cols[i] + cols[i + 1]) / 2, 56.2, w, 10, { align: "center" });
+  }
+  // Row 4 (12)
+  box(L, 60, R, 94); lab("12. Remarks:", L + 1.5, 64.5);
+  d.setFont(F, "normal"); let rs = 10, lines;
+  for (;;) { d.setFontSize(rs); lines = d.splitTextToSize(rec.remarks || "", 273); if (lines.length * rs * 0.42 <= 25 || rs <= 7) break; rs -= 0.5; }
+  d.text(lines, L + 1.5, 70.5);
+  // Row 5 (13a / 14a)
+  box(L, 94, 140, 112); box(140, 94, R, 112);
+  d.setFont(F, "bold"); d.setFontSize(9); d.text("13a.", L + 1.5, 98.3); d.setFont(F, "normal");
+  d.text("Certifies that the items identified above were manufactured in conformity to:", L + 8, 98.3);
+  cbox(L + 1.5, 100.6, false); d.text("approved design data and are in a condition for safe operation", L + 7, 103.3);
+  cbox(L + 1.5, 105.6, false); d.text("non-approved design data specified in block 12", L + 7, 108.3);
+  d.setFont(F, "bold"); d.text("14a.", 141.5, 98.3); d.setFont(F, "normal");
+  cbox(149, 95.6, true); d.text("Part 145.A.50 Release to Service", 154, 98.3);
+  cbox(212, 95.6, false); d.text("Other regulation specified in block 12", 217, 98.3);
+  d.setFontSize(8.6);
+  d.text(d.splitTextToSize("Certifies that unless otherwise specified in block 12, the work identified in block 11 and described in block 12, was accomplished in accordance with Part-145 and in respect to that work the items are considered ready for release to service.", 143), 141.5, 102.4);
+  // Row 6 / 7 (13b-e, 14b-e)
+  const c6 = [L, 75, 140, 215, R];
+  const h6 = ["13b. Authorised Signature:", "13c. Approval/Authorisation Number:", "14b. Authorised Signature:", "14c. Certificate/Approval Ref. №:"];
+  const h7 = ["13d. Name:", "13e. Date (dd mmm yyyy):", "14d. Name:", "14e. Date (dd mmm yyyy):"];
+  for (let i = 0; i < 4; i++) { box(c6[i], 112, c6[i + 1], 130); lab(h6[i], c6[i] + 1.5, 116.3); box(c6[i], 130, c6[i + 1], 146); lab(h7[i], c6[i] + 1.5, 134.3); }
+  txt(st.approvalRef, (215 + R) / 2, 124.5, 11, { align: "center" });
+  fit(rec.engineer.name, (140 + 215) / 2, 141.5, 70, 11, { align: "center" });
+  txt(fmtDate(rec.date, st.dateFmt), (215 + R) / 2, 141.5, 11, { align: "center" });
+  if (opts.sig && opts.sig.data) {
+    const bw = 64, bh = 12.5; let w = bw, h = bw * opts.sig.h / opts.sig.w; if (h > bh) { h = bh; w = bh * opts.sig.w / opts.sig.h; }
+    d.addImage(opts.sig.data, "PNG", (140 + 215) / 2 - w / 2, 117 + (bh - h) / 2, w, h, undefined, "FAST");
+  } else if (opts.preview) {
+    d.setTextColor(150); txt("[ signature applied on issue ]", (140 + 215) / 2, 124.5, 9, { align: "center" }); d.setTextColor(0);
+  }
+  // diagonal through block 13
+  d.setLineWidth(0.3); d.line(L, 146, 140, 94);
+  // Row 8 (user / installer)
+  box(L, 146, R, 182);
+  txt("USER/INSTALLER RESPONSIBILITIES", (L + R) / 2, 151.5, 9, { align: "center" });
+  d.setFont(F, "normal"); d.setFontSize(8.8);
+  let y = 157;
+  for (const p of [
+    "This certificate does not automatically constitute authority to install.",
+    "Where working in accordance with the national regulations of an Airworthiness Authority different than the Airworthiness Authority of the country specified in block 1, the user/installer shall ensure that their Airworthiness Authority accepts items from the Airworthiness Authority of the country specified in block 1.",
+    "Statements in block(s) 13a and 14a do not constitute installation certification. In all cases aircraft maintenance records must contain an installation certification issued in accordance with the national regulations by the user/installer before the aircraft may be flown."]) {
+    const ls = d.splitTextToSize(p, 273); d.text(ls, L + 1.5, y); y += ls.length * 3.9 + 2.2;
+  }
+  txt(st.footer, L + 4, 189, 8.5);
+  if (opts.preview || opts.voidStamp) {
+    d.saveGraphicsState(); d.setGState(new d.GState({ opacity: opts.voidStamp ? 0.35 : 0.12 }));
+    d.setTextColor(opts.voidStamp ? 200 : 60, 0, 0); d.setFont(F, "bold"); d.setFontSize(110);
+    d.text(opts.voidStamp ? "VOID" : "PREVIEW", 148, 120, { align: "center", angle: 18 });
+    d.restoreGraphicsState(); d.setTextColor(0);
+  }
+  d.setProperties({ title: "EASA Form 1 " + rec.id, subject: rec.item.desc + " P/N " + rec.item.pn + " S/N " + rec.item.sn, creator: "Fleet Air EASA Form 1 Generator " + APP_VERSION });
+  return d;
+}
+function draftRecord() {
+  const f = collect(); const p = curProject(); const eng = S.engineers.find(e => e.id === f.engId);
+  return {
+    id: fmtTrack(nextNumberCached()),
+    project: { id: p.id, customer: p.customer, wo: p.wo, acType: p.acType, amm: p.amm, reg: p.reg, msn: p.msn, tsn: p.tsn, csn: p.csn, rev: revText(p) },
+    item: { desc: f.desc, pn: f.pn, qty: f.qty, unit: f.unit, sn: f.sn, status: f.status, removedAs: f.removedAs, ctsn: f.ctsn, ccsn: f.ccsn, ctso: f.ctso, ccso: f.ccso, aw: f.aw, refs: f.refs },
+    remarks: f.remarks, manualRemarks: f.manual,
+    engineer: eng ? { id: eng.id, name: eng.name, auth: eng.auth, sig: eng.sig } : { name: "" },
+    date: f.date
+  };
+}
+const schedulePreview = debounce(renderPreview, 500);
+function renderPreview() {
+  if (!S.settings) return;
+  try {
+    const rec = draftRecord();
+    $("#nextNo").textContent = "Next number: " + rec.id;
+    const url = URL.createObjectURL(buildForm1(rec, { preview: true }).output("blob"));
+    showPdf(url);
+  } catch (e) { console.error(e); toast("Preview error: " + esc(e.message), "err", 6000); }
+}
+/* The Chrome PDF viewer inside an iframe can stop repainting after many src changes,
+   so every update gets a fresh iframe element instead of a new src. */
+function showPdf(url) {
+  if (S.lastPdfUrl) setTimeout(((u) => () => URL.revokeObjectURL(u))(S.lastPdfUrl), 4000);
+  S.lastPdfUrl = url;
+  const old = $("#preview"); const f = document.createElement("iframe");
+  f.id = "preview"; f.title = "Preview"; f.src = url + "#toolbar=1&navpanes=0&view=FitH";
+  old.replaceWith(f);
+}
+
+/* ====================================================================== */
+/*  Signatures                                                            */
+/* ====================================================================== */
+async function scanSignatures() { S.sigFiles = (await listFiles("signatures")).filter(n => /\.(png|jpe?g)$/i.test(n)); }
+async function loadSig(file) {
+  if (!file) return null;
+  if (S.sigCache[file]) return S.sigCache[file];
+  let blob; try { blob = await readFileObj("signatures/" + file); } catch (e) { return null; }
+  const url = URL.createObjectURL(blob);
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; }).catch(() => null);
+  if (!img) return null;
+  // always re-encode to PNG (keeps transparency, removes odd encodings)
+  const c0 = document.createElement("canvas"); c0.width = img.naturalWidth; c0.height = img.naturalHeight;
+  const x0 = c0.getContext("2d"); x0.drawImage(img, 0, 0);
+  // trim empty margins (transparent or white) so the signature fills its box
+  const px = x0.getImageData(0, 0, c0.width, c0.height).data;
+  let minX = c0.width, minY = c0.height, maxX = -1, maxY = -1;
+  for (let y = 0; y < c0.height; y++) for (let x = 0; x < c0.width; x++) {
+    const i = (y * c0.width + x) * 4;
+    if (px[i + 3] > 40 && (px[i] < 225 || px[i + 1] < 225 || px[i + 2] < 225)) { if (x < minX) minX = x; if (x > maxX) maxX = x; if (y < minY) minY = y; if (y > maxY) maxY = y; }
+  }
+  let c = c0;
+  if (maxX > minX && maxY > minY) {
+    const pad = 4; minX = Math.max(0, minX - pad); minY = Math.max(0, minY - pad); maxX = Math.min(c0.width - 1, maxX + pad); maxY = Math.min(c0.height - 1, maxY + pad);
+    c = document.createElement("canvas"); c.width = maxX - minX + 1; c.height = maxY - minY + 1;
+    c.getContext("2d").drawImage(c0, minX, minY, c.width, c.height, 0, 0, c.width, c.height);
+  }
+  const sig = { data: c.toDataURL("image/png"), w: c.width, h: c.height, url: c.toDataURL("image/png") };
+  S.sigCache[file] = sig; return sig;
+}
+
+/* ====================================================================== */
+/*  Records / issue                                                       */
+/* ====================================================================== */
+async function loadRecords() {
+  const files = (await listFiles("records")).filter(n => n.endsWith(".json"));
+  const out = [];
+  for (const n of files) { const r = await readJSON("records/" + n, null); if (r && r.id) { r._file = n.slice(0, -5); out.push(r); } }
+  out.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+  S.records = out;
+}
+async function issue() {
+  const btn = $("#btnIssue");
+  const f = collect();
+  const miss = [];
+  if (!f.desc) miss.push("Description"); if (!f.pn) miss.push("Part No."); if (!f.sn) miss.push("Serial No. (use N/A if none)");
+  if (!f.engId) miss.push("Certifying engineer"); if (!f.date) miss.push("Date");
+  if (miss.length) { toast("Fill in: " + miss.join(", "), "err"); return; }
+  if (!f.refs.length && !confirm("No AMM reference selected. Issue anyway?")) return;
+  const eng = S.engineers.find(e => e.id === f.engId);
+  const prob = engProblem(eng, f.date); if (prob) { toast(esc(eng.name) + ": " + esc(prob), "err", 8000); return; }
+  if (!f.desc) { toast("Description is empty: select the position or the AMM task", "err"); return; }
+  if (eng.pinHash) {
+    const pin = prompt("PIN for " + eng.name); if (pin == null) return;
+    if ((await sha256(eng.id + ":" + pin)) !== eng.pinHash) { toast("Wrong PIN", "err"); return; }
+  }
+  const sig = await loadSig(eng.sig);
+  if (!sig && !confirm("No signature file found for " + eng.name + ". Issue without electronic signature (to be signed by hand)?")) return;
+  btn.disabled = true;
+  try {
+    await loadRecords();
+    if ((await syncCheck()).length && !confirm("A sync or numbering problem was found (see the red banner). Issue anyway?")) return;
+    const others = await recentOtherIssues();
+    if (others.length) {
+      const o = others[0], min = Math.max(1, Math.round((Date.now() - Date.parse(o.lastIssueAt)) / 60000));
+      if (!confirm(`Workstation ${o.station} issued ${o.lastNo} ${min} min ago. Its newest certificates may not be synced to this PC yet, and the same number could be used twice. Wait until Nextcloud has synced (green tick) and make sure ${o.station} is not issuing now. Continue?`)) return;
+    }
+    const dup = S.records.find(r => r.status !== "VOID" && r.item.pn === f.pn && r.item.sn === f.sn && f.sn !== "N/A");
+    if (dup && !confirm(`${dup.id} was already issued for P/N ${f.pn} S/N ${f.sn}. Issue another one?`)) return;
+    const rec = draftRecord();
+    let n = nextNumberCached(), file;
+    for (;;) { rec.id = fmtTrack(n); file = fileSafe(rec.id); if (!(await exists("records/" + file + ".json"))) break; n++; }
+    Object.assign(rec, { status: "ISSUED", issuedAt: new Date().toISOString(), station: stationName() || undefined, pdf: "issued/" + file + ".pdf", queueId: S.queueId || undefined });
+    await writeJSON("records/" + file + ".json", rec); // reserves the number first
+    const blob = buildForm1(rec, { sig }).output("blob");
+    await writeFile(rec.pdf, blob);
+    rec._file = file; S.records.push(rec);
+    await appendActivity(`ISSUED ${rec.id} | ${rec.item.desc} | P/N ${rec.item.pn} | S/N ${rec.item.sn} | ${rec.engineer.name} | ${stationName()}`);
+    await touchStation(rec.id);
+    if (S.queueId) { S.queue = S.queue.filter(q => q.id !== S.queueId); await writeJSON("config/queue.json", S.queue); }
+    await writeLogCsv();
+    const url = URL.createObjectURL(blob); const dlUrl = URL.createObjectURL(blob); // dlUrl is never revoked, so the link keeps working
+    showPdf(url);
+    toast(`<b>${esc(rec.id)}</b> issued and saved to issued/${esc(file)}.pdf &nbsp; <a href="${dlUrl}" target="_blank">Open</a> &nbsp; <a href="${dlUrl}" download="${esc(file)}.pdf">Download</a>`, "ok", 15000);
+    $("#lastPdf").innerHTML = ` &nbsp; <a class="btn sm" href="${dlUrl}" download="${esc(file)}.pdf">Download ${esc(rec.id)} PDF</a>`;
+    renderLog(); renderQueue();
+    const keepQueue = S.queue.length && S.queueId;
+    clearItem();
+    if (keepQueue) toast(`${S.queue.length} item(s) left in the queue.`, "", 4000);
+  } catch (e) { console.error(e); toast("Saving failed: " + esc(e.message), "err", 10000); }
+  finally { btn.disabled = false; }
+}
+
+/* ====================================================================== */
+/*  Log                                                                   */
+/* ====================================================================== */
+function filteredRecords() {
+  const q = $("#logQ").value.trim().toLowerCase(), pj = $("#logProj").value;
+  return S.records.filter(r => (!pj || r.project.id === pj) &&
+    (!q || [r.id, r.item.pn, r.item.sn, r.item.desc, r.engineer.name].join(" ").toLowerCase().includes(q)));
+}
+function renderLog() {
+  $("#logCnt").textContent = S.records.length;
+  const rows = filteredRecords().slice().reverse();
+  $("#logTable").innerHTML = `<table class="tbl"><thead><tr><th>Certificate</th><th>Date</th><th>Customer</th><th>Description</th><th>P/N</th><th>S/N</th><th>Status/Work</th><th>Issued by</th><th>State</th><th></th></tr></thead><tbody>` +
+    rows.map(r => `<tr class="${r.status === "VOID" ? "void" : ""}"><td><b>${esc(r.id)}</b></td><td>${esc(fmtDate(r.date, S.settings.dateFmt))}</td><td>${esc(r.project.customer)}<div class="small muted">${esc(r.project.reg)}</div></td><td>${esc(r.item.desc)}</td><td>${esc(r.item.pn)}</td><td>${esc(r.item.sn)}</td><td>${esc(r.item.status)}</td><td>${esc(r.engineer.name)}</td><td class="st">${r.status === "VOID" ? "VOID" : "issued"}${r.status === "VOID" ? `<div class="small" title="${esc(r.voidReason)}">${esc(r.voidReason)}</div>` : ""}</td>
+      <td style="white-space:nowrap"><button class="btn sm" data-a="open" data-id="${esc(r.id)}">PDF</button> <button class="btn sm" data-a="dl" data-id="${esc(r.id)}">Download</button> <button class="btn sm" data-a="copy" data-id="${esc(r.id)}">Copy to new</button> ${r.status === "VOID" ? "" : `<button class="btn sm danger" data-a="void" data-id="${esc(r.id)}">Void</button>`} <button class="btn sm danger" data-a="del" data-id="${esc(r.id)}" title="Delete completely">&#128465;</button></td></tr>`).join("") +
+    `</tbody></table>` + (rows.length ? "" : '<p class="muted" style="padding:10px">No certificates yet.</p>');
+  $$("#logTable button").forEach(b => b.onclick = () => logAction(b.dataset.a, b.dataset.id));
+}
+async function logAction(a, id) {
+  const r = S.records.find(x => x.id === id); if (!r) return;
+  if (a === "open" || a === "dl") {
+    let blob; try { blob = await readFileObj(r.pdf); } catch (e) {
+      blob = buildForm1(r, { sig: await loadSig(r.engineer.sig), voidStamp: r.status === "VOID" }).output("blob");
+      toast("Stored PDF not found, regenerated from the record.", "", 5000);
+    }
+    if (a === "dl") downloadBlob(blob, r._file + (r.status === "VOID" ? "_VOID" : "") + ".pdf");
+    else window.open(URL.createObjectURL(blob), "_blank");
+  } else if (a === "del") {
+    if (!confirm(`Delete ${r.id} completely?\n\nThe record, its PDF and the VOID copy will be removed from the folder and from the log. This cannot be undone.\nUse "Void" instead for a real certificate that was issued by mistake.`)) return;
+    const typed = prompt(`To confirm, type the certificate number: ${r.id}`);
+    if (typed == null) return;
+    if (typed.trim().toUpperCase() !== r.id.toUpperCase()) { toast("Number does not match. Nothing deleted.", "err"); return; }
+    for (const f of ["records/" + r._file + ".json", "issued/" + r._file + ".pdf", "issued/" + r._file + "_VOID.pdf"]) await removeFile(f);
+    S.records = S.records.filter(x => x !== r);
+    await appendActivity(`DELETED ${r.id} | ${r.item.desc} | P/N ${r.item.pn} | S/N ${r.item.sn} | ${stationName()}`);
+    await writeLogCsv(); renderLog(); renderPreview(); toast(esc(r.id) + " deleted.", "", 4000);
+  } else if (a === "copy") {
+    loadItem(Object.assign({}, r.item));
+  } else if (a === "void") {
+    const reason = prompt(`Void ${r.id}? Enter the reason:`); if (!reason) return;
+    const who = prompt("Your name:"); if (!who) return;
+    Object.assign(r, { status: "VOID", voidReason: reason, voidBy: who, voidAt: new Date().toISOString() });
+    const copy = Object.assign({}, r); delete copy._file;
+    await writeJSON("records/" + r._file + ".json", copy);
+    try { await writeFile("issued/" + r._file + "_VOID.pdf", buildForm1(r, { sig: null, voidStamp: true }).output("blob")); } catch (e) {}
+    await appendActivity(`VOID ${r.id} | ${reason} | by ${who} | ${stationName()}`);
+    await writeLogCsv(); renderLog(); toast(esc(r.id) + " marked VOID.", "", 4000);
+  }
+}
+function csvOf(recs) {
+  const cols = ["#", "Customer", "Certificate number", "Component name", "Part number", "Serial number", "Qty", "Status of work", "Work package ref", "Date", "Remarks", "AMM references", "Aircraft", "MSN", "Issued by", "Authorisation No.", "State", "Void reason"];
+  const q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+  const lines = [cols.map(q).join(";")];
+  recs.forEach((r, i) => lines.push([i + 1, r.project.customer, r.id, r.item.desc, r.item.pn, r.item.sn, `${r.item.qty} ${r.item.unit}`, r.item.status, r.project.wo,
+    fmtDate(r.date, S.settings.dateFmt), r.remarks, (r.item.refs || []).join(" "), r.project.reg, r.project.msn, r.engineer.name, r.engineer.auth || "", r.status, r.voidReason || ""].map(q).join(";")));
+  return "﻿" + lines.join("\r\n");
+}
+async function writeLogCsv() { try { await writeFile("log/EASA_Form1_Log.csv", csvOf(S.records)); } catch (e) { console.warn(e); } }
+/* Direct download with a proper file name (the Chrome PDF viewer cannot save blob: pages opened from file://) */
+function downloadBlob(blob, name) {
+  const u = URL.createObjectURL(blob); const a = document.createElement("a");
+  a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 60000);
+}
+
+async function buildLogPdf(recs) {
+  const st = S.settings, d = newDoc("landscape"), F = "Carlito";
+  const L = 10, R = 287;
+  const cols = [["#", 8], ["CUSTOMER", 24], ["CERTIFICATE\nNUMBER", 23], ["COMPONENT NAME", 32], ["PART NUMBER", 27], ["SERIAL NUMBER", 23], ["STATUS OF\nWORK/WORK\nPACKAGE REF.", 30], ["DATE", 18], ["REMARKS", 30], ["MRO\nAUTHORIZATION\nNUMBER", 22], ["N. SURNAME", 22], ["SIGNATURE", 18]];
+  const sigs = {};
+  for (const r of recs) if (r.engineer.sig && !(r.engineer.sig in sigs)) sigs[r.engineer.sig] = await loadSig(r.engineer.sig);
+  const perPage = 22, pages = Math.max(1, Math.ceil(recs.length / perPage)), rowH = 6.4;
+  for (let p = 0; p < pages; p++) {
+    if (p) d.addPage();
+    d.addImage(F1_ASSETS.logo, "PNG", L + 2, 10, 48, 48 * 71 / 458);
+    d.setFont(F, "normal"); d.setFontSize(9); d.text("EASA Part-145", R - 30, 13); d.text("Approval № " + st.approvalRef, R - 30, 17);
+    d.setFillColor(128, 128, 128); d.rect(L, 21, R - L, 1.6, "F");
+    d.setFont(F, "bold"); d.setFontSize(11); d.text("EASA FORM 1 REGISTRATION LOG", (L + R) / 2, 29, { align: "center" });
+    // header
+    let x = L; const y0 = 32, hH = 11;
+    d.setFillColor(128, 128, 128); d.setDrawColor(0); d.setLineWidth(0.2);
+    for (const [h, w] of cols) {
+      if (h === "N. SURNAME" || h === "SIGNATURE") { d.rect(x, y0 + hH / 2, w, hH / 2, "FD"); }
+      else d.rect(x, y0, w, hH, "FD");
+      x += w;
+    }
+    const issuedX = L + cols.slice(0, 10).reduce((s, c) => s + c[1], 0);
+    d.rect(issuedX, y0, 40, hH / 2, "FD");
+    d.setTextColor(255); d.setFontSize(6.6); d.setFont(F, "bold");
+    x = L;
+    for (const [h, w] of cols) {
+      const ls = h.split("\n");
+      if (h === "N. SURNAME" || h === "SIGNATURE") d.text(h, x + 1, y0 + hH / 2 + 3.6);
+      else d.text(ls, x + 1, y0 + hH / 2 + 1.2 - (ls.length - 1) * 1.3);
+      x += w;
+    }
+    d.text("ISSUED BY", issuedX + 1, y0 + 3.6);
+    d.setTextColor(0);
+    // rows
+    const slice = recs.slice(p * perPage, p * perPage + perPage);
+    for (let i = 0; i < perPage; i++) {
+      const y = y0 + hH + i * rowH; x = L;
+      const r = slice[i];
+      for (const [, w] of cols) { d.rect(x, y, w, rowH); x += w; }
+      if (!r) continue;
+      const isVoid = r.status === "VOID";
+      const cells = [p * perPage + i + 1, r.project.customer, r.id, r.item.desc, r.item.pn, r.item.sn, `${r.item.status} / ${r.project.wo}`, fmtDate(r.date, "dmy"),
+        isVoid ? "VOID: " + (r.voidReason || "") : `${r.project.reg} MSN ${r.project.msn}`, r.engineer.auth || st.approvalRef, r.engineer.name, ""];
+      x = L; d.setFont(F, "normal");
+      cells.forEach((c, ci) => {
+        const w = cols[ci][1];
+        let s = 7; d.setFontSize(s); let ls = d.splitTextToSize(String(c), w - 1.6);
+        while (ls.length > 2 && s > 5) { s -= 0.5; d.setFontSize(s); ls = d.splitTextToSize(String(c), w - 1.6); }
+        ls = ls.slice(0, 2);
+        if (isVoid && ci === 8) d.setTextColor(192, 57, 43);
+        d.text(ls, x + 0.8, y + (ls.length === 1 ? 4.1 : 2.7));
+        d.setTextColor(0);
+        x += w;
+      });
+      const sg = r.engineer.sig && sigs[r.engineer.sig];
+      if (sg && !isVoid) {
+        const bw = cols[11][1] - 2, bh = rowH - 1; let w = bw, h = bw * sg.h / sg.w; if (h > bh) { h = bh; w = bh * sg.w / sg.h; }
+        d.addImage(sg.data, "PNG", R - cols[11][1] + 1 + (bw - w) / 2, y + 0.5 + (bh - h) / 2, w, h, undefined, "FAST");
+      }
+    }
+    d.setFont(F, "normal"); d.setFontSize(8.5);
+    d.text(st.logFooter, L + 4, 201); d.text(`Page ${p + 1} of ${pages}`, R - 4, 201, { align: "right" });
+  }
+  d.setProperties({ title: "EASA Form 1 Registration Log" });
+  return d;
+}
+
+/* ====================================================================== */
+/*  Queue                                                                 */
+/* ====================================================================== */
+function renderQueue() {
+  renderBatch();
+  $("#qCnt").textContent = S.queue.length;
+  $("#qTable").innerHTML = S.queue.length ? `<table class="tbl"><thead><tr><th>#</th><th>P/N</th><th>S/N</th><th>Qty</th><th>Description (AMM)</th><th></th></tr></thead><tbody>` +
+    S.queue.map((q, i) => {
+      const rp = resolvePn(q.pn); const pn = rp.pns.length === 1 ? rp.pns[0] : q.pn;
+      const pos = positionsFor(pn); const db = curDB();
+      const d = q.desc && (q.refs || []).length ? esc(q.desc) : (pos.length === 1 && pos.level < 3) ? esc(descFromTitle(pos[0][1])) : pos.length ? `<span style="color:var(--warn)">${pos.length} positions: select on load</span>` : (db && db.parts[pn] ? '<span style="color:var(--warn)">no AMM task linked</span>' : '<span style="color:var(--bad)">P/N not in IPD</span>') + (q.desc ? " " + esc(q.desc) : "");
+      return `<tr><td>${i + 1}</td><td><b>${esc(q.pn)}</b></td><td>${esc(q.sn)}</td><td>${esc(q.qty)}</td><td>${d}</td><td style="white-space:nowrap"><button class="btn sm pri" data-a="load" data-id="${q.id}">Load</button> <button class="btn sm danger" data-a="del" data-id="${q.id}">&times;</button></td></tr>`;
+    }).join("") + "</tbody></table>" : '<p class="muted">Queue is empty.</p>';
+  $$("#qTable button").forEach(b => b.onclick = async () => {
+    const q = S.queue.find(x => x.id === b.dataset.id);
+    if (b.dataset.a === "load") loadItem(q, q.id);
+    else { S.queue = S.queue.filter(x => x.id !== q.id); await writeJSON("config/queue.json", S.queue); renderQueue(); }
+  });
+}
+/* ---- Batch release of the queue (1.7) ----
+   Only items that are complete (description + AMM task) and belong to the active project are released.
+   The certifying engineer has to open the review PDF of exactly these items first; any change of the
+   queue, the engineer or the project locks the issue button again. */
+function batchItems() {
+  const p = curProject();
+  return S.queue.filter(q => q.desc && (q.refs || []).length && q.pn && q.sn && (!q.project || q.project === p.id));
+}
+const batchKey = () => JSON.stringify([$("#qEng").value, curProject(), todayISO(), batchItems()]);
+function batchRecord(q, eng, n) {
+  const p = curProject();
+  const f = { desc: q.desc.toUpperCase(), pn: q.pn.toUpperCase(), sn: q.sn.toUpperCase(), qty: String(q.qty || 1), unit: FIXED.unit, status: FIXED.status, removedAs: FIXED.removedAs,
+    ctsn: q.ctsn || "UNK", ccsn: q.ccsn || "UNK", ctso: q.ctso || "UNK", ccso: q.ccso || "UNK", aw: q.aw || "No Airworthiness task due", refs: q.refs.slice() };
+  return {
+    id: fmtTrack(n),
+    project: { id: p.id, customer: p.customer, wo: p.wo, acType: p.acType, amm: p.amm, reg: p.reg, msn: p.msn, tsn: p.tsn, csn: p.csn, rev: revText(p) },
+    item: f, remarks: buildRemarks(f, p), manualRemarks: false,
+    engineer: { id: eng.id, name: eng.name, auth: eng.auth, sig: eng.sig }, date: todayISO()
+  };
+}
+function renderBatch() {
+  if (!S.settings) return;
+  const cur = $("#qEng").value; const date = todayISO();
+  $("#qEng").innerHTML = '<option value="">Select certifying engineer...</option>' + S.engineers.map(e => { const pr = engProblem(e, date); return `<option value="${e.id}" ${pr ? 'disabled class="opt-off"' : ""}>${esc(e.name)}  ${esc(e.auth || "")}${pr ? "  (" + esc(pr) + ")" : ""}</option>`; }).join("");
+  if (S.engineers.some(e => e.id === cur && !engProblem(e, date))) $("#qEng").value = cur;
+  const n = batchItems().length;
+  $("#qBatchInfo").textContent = `Ready: ${n} of ${S.queue.length}`;
+  $("#qReview").disabled = !n;
+  $("#qIssueAll").disabled = !n || S.batchReviewed !== batchKey();
+}
+function batchEngineer() {
+  const eng = S.engineers.find(e => e.id === $("#qEng").value);
+  if (!eng) { toast("Fill in: Certifying engineer", "err"); return null; }
+  const prob = engProblem(eng, todayISO()); if (prob) { toast(esc(eng.name) + ": " + esc(prob), "err", 8000); return null; }
+  return eng;
+}
+function reviewQueue() {
+  const eng = batchEngineer(); if (!eng) return;
+  const items = batchItems(); let n = nextNumberCached(), doc = null;
+  for (const q of items) { const r = batchRecord(q, eng, n++); doc = doc ? buildForm1(r, { preview: true, doc }) : buildForm1(r, { preview: true }); }
+  if (!doc) return;
+  window.open(URL.createObjectURL(doc.output("blob")), "_blank");
+  S.batchReviewed = batchKey(); renderBatch();
+}
+async function issueQueue() {
+  const eng = batchEngineer(); if (!eng) return;
+  S.queue = await readJSON("config/queue.json", []);
+  if (S.batchReviewed !== batchKey()) { renderQueue(); toast("The queue has changed. Review the PDF again.", "err", 8000); return; }
+  const items = batchItems();
+  if (eng.pinHash) {
+    const pin = prompt("PIN for " + eng.name); if (pin == null) return;
+    if ((await sha256(eng.id + ":" + pin)) !== eng.pinHash) { toast("Wrong PIN", "err"); return; }
+  }
+  const sig = await loadSig(eng.sig); if (!sig) { toast("Signature file not found", "err"); return; }
+  await loadRecords();
+  if ((await syncCheck()).length) { toast("Sync or numbering problem found, see the red banner.", "err", 8000); return; }
+  const others = await recentOtherIssues();
+  if (others.length) { toast(`Workstation ${esc(others[0].station)} has just issued certificates. Wait 10 minutes and let Nextcloud sync.`, "err", 10000); return; }
+  const same = (r, q) => r.status !== "VOID" && normPn(r.item.pn) === normPn(q.pn) && r.item.sn === q.sn.toUpperCase() && !/^(N\/A|NSN|UNK)$/.test(r.item.sn);
+  const dup = items.map(q => S.records.find(r => same(r, q))).filter(Boolean);
+  if (dup.length) { toast("Already issued: " + esc(dup.map(r => r.id).join(", ")) + ". Remove these items from the queue.", "err", 12000); return; }
+  if (!confirm(`${eng.name}, ${eng.auth}: I have reviewed all ${items.length} certificates and release them to service with my signature. Continue?`)) return;
+  const btn = $("#qIssueAll"); btn.disabled = true; let done = 0;
+  try {
+    for (const q of items) {
+      let n = nextNumberCached(), file, id;
+      for (;;) { id = fmtTrack(n); file = fileSafe(id); if (!(await exists("records/" + file + ".json"))) break; n++; }
+      const rec = Object.assign(batchRecord(q, eng, n), { status: "ISSUED", issuedAt: new Date().toISOString(), station: stationName() || undefined, pdf: "issued/" + file + ".pdf", queueId: q.id, batch: true });
+      await writeJSON("records/" + file + ".json", rec);
+      await writeFile(rec.pdf, buildForm1(rec, { sig }).output("blob"));
+      rec._file = file; S.records.push(rec);
+      await appendActivity(`ISSUED ${rec.id} | ${rec.item.desc} | P/N ${rec.item.pn} | S/N ${rec.item.sn} | ${rec.engineer.name} | ${stationName()} | batch`);
+      S.queue = S.queue.filter(x => x.id !== q.id); await writeJSON("config/queue.json", S.queue);
+      done++; $("#qBatchInfo").textContent = `Issued: ${done} of ${items.length}`;
+    }
+    toast(`Issued: ${done} of ${items.length}`, "ok", 15000);
+  } catch (e) { console.error(e); toast("Saving failed: " + esc(e.message), "err", 10000); }
+  if (done) { await touchStation(S.records[S.records.length - 1].id); await writeLogCsv(); }
+  S.batchReviewed = null; renderLog(); renderQueue(); schedulePreview();
+}
+async function addToQueue() {
+  const raw = $("#qPaste").value; const added = [];
+  for (const line of raw.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const c = line.split(line.includes("\t") ? "\t" : ";").map(s => s.trim());
+    if (/^(p\/?n|part|item|desc)/i.test(c[0]) || /^s\/?n|serial/i.test(c[1] || "")) continue;
+    if (!c[0]) continue;
+    added.push({ id: uid(), pn: c[0].toUpperCase(), sn: (c[1] || "").toUpperCase(), qty: parseInt(c[2], 10) || 1, desc: (c[3] || "").toUpperCase() });
+  }
+  if (!added.length) { toast("Nothing recognised. Expected columns: P/N, S/N, Qty.", "err"); return; }
+  S.queue = (await readJSON("config/queue.json", [])).concat(added);
+  await writeJSON("config/queue.json", S.queue);
+  $("#qPaste").value = ""; renderQueue(); toast(added.length + " item(s) added to the queue.", "ok", 3000);
+}
+
+/* ====================================================================== */
+/*  Settings / engineers / projects                                       */
+/* ====================================================================== */
+async function saveSettings() { await writeJSON("config/settings.json", S.settings); }
+function renderProjects() {
+  const st = S.settings;
+  const opts = st.projects.map(p => `<option value="${esc(p.id)}">${esc(p.id)} (${esc(p.customer)})</option>`).join("");
+  $("#projSel").innerHTML = opts; $("#projSel").value = st.activeProject;
+  $("#sp_sel").innerHTML = opts; $("#sp_sel").value = st.activeProject;
+  $("#logProj").innerHTML = '<option value="">All aircraft</option>' + st.projects.map(p => `<option value="${esc(p.id)}">${esc(p.id)}</option>`).join("");
+  fillProjectForm(curProject());
+  const db = curDB();
+  $("#ammPill").textContent = db ? `AMM ${db.type} ${revText(curProject())}` : "AMM: no database";
+  $("#ammPill").className = "pill " + (db ? "ok" : "bad"); renderFooter();
+}
+function fillProjectForm(p) {
+  $("#sp_amm").innerHTML = Object.keys(DBS).map(k => `<option>${esc(k)}</option>`).join("");
+  for (const k of ["id", "customer", "wo", "acType", "reg", "msn", "tsn", "csn", "rev"]) $("#sp_" + k).value = p[k] || "";
+  $("#sp_amm").value = p.amm;
+}
+async function saveProject() {
+  const st = S.settings; const oldId = $("#sp_sel").value;
+  const p = {}; for (const k of ["id", "customer", "wo", "acType", "reg", "msn", "tsn", "csn", "rev"]) p[k] = $("#sp_" + k).value.trim();
+  p.amm = $("#sp_amm").value; p.reg = p.reg.toUpperCase();
+  if (!p.id) { toast("Aircraft ID is required", "err"); return; }
+  const i = st.projects.findIndex(x => x.id === oldId);
+  if (i >= 0 && (oldId === p.id || !st.projects.some(x => x.id === p.id))) st.projects[i] = p; else if (!st.projects.some(x => x.id === p.id)) st.projects.push(p); else { toast("Aircraft ID already exists", "err"); return; }
+  st.activeProject = p.id; await saveSettings(); renderProjects(); refreshRemarks(); toast("Aircraft saved", "ok", 2500);
+}
+function fillSettingsForm() {
+  const st = S.settings;
+  $("#s_authority").value = st.authority; $("#s_org").value = st.org; $("#s_appr").value = st.approvalRef; $("#s_datefmt").value = st.dateFmt;
+  $("#s_prefix").value = st.trackPrefix; $("#s_digits").value = st.trackDigits; $("#s_start").value = st.trackStart;
+  $("#s_footer").value = st.footer; $("#s_logfooter").value = st.logFooter;
+}
+async function saveSettingsForm() {
+  const st = S.settings;
+  Object.assign(st, { authority: $("#s_authority").value.trim(), org: $("#s_org").value.trim(), approvalRef: $("#s_appr").value.trim(), dateFmt: $("#s_datefmt").value,
+    trackPrefix: $("#s_prefix").value.trim(), trackDigits: Math.max(1, +$("#s_digits").value || 5), trackStart: Math.max(1, +$("#s_start").value || 1),
+    footer: $("#s_footer").value.trim(), logFooter: $("#s_logfooter").value.trim() });
+  await saveSettings(); refreshRemarks(); toast("Settings saved", "ok", 2500);
+}
+async function renderEngineers() {
+  $("#e_sig").innerHTML = '<option value="">(no signature)</option>' + S.sigFiles.map(f => `<option>${esc(f)}</option>`).join("");
+  const rows = [];
+  for (const e of S.engineers) {
+    const sg = await loadSig(e.sig);
+    const exp = e.validTo && e.validTo < todayISO();
+    rows.push(`<tr><td><b>${esc(e.name)}</b></td><td style="white-space:nowrap">${esc(e.auth || "")}</td><td style="${exp ? "color:var(--bad);font-weight:700" : ""}">${esc(fmtDate(e.validTo, "dmy"))}</td><td>${esc((e.types || []).join(", "))}</td><td>${sg ? `<img class="sigthumb" src="${sg.url}">` : `<span style="color:var(--bad)">${e.sig ? "file missing: " + esc(e.sig) : "none"}</span>`}</td><td>${e.pinHash ? "PIN set" : "-"}</td>
+      <td style="white-space:nowrap"><button class="btn sm" data-a="edit" data-id="${e.id}">Edit</button> <button class="btn sm danger" data-a="del" data-id="${e.id}">&times;</button></td></tr>`);
+  }
+  $("#engTable").innerHTML = S.engineers.length ? `<table class="tbl"><thead><tr><th>Name</th><th>Auth. No.</th><th>Valid to</th><th>Types</th><th>Signature</th><th>PIN</th><th></th></tr></thead><tbody>${rows.join("")}</tbody></table>` : '<p class="muted">No engineers yet.</p>';
+  $$("#engTable button").forEach(b => b.onclick = async () => {
+    const e = S.engineers.find(x => x.id === b.dataset.id);
+    if (b.dataset.a === "edit") { $("#e_name").value = e.name; $("#e_auth").value = e.auth || ""; $("#e_sig").value = e.sig || ""; $("#e_valid").value = e.validTo || ""; $("#e_types").value = (e.types || []).join(", "); $("#e_pin").value = ""; $("#e_add").dataset.id = e.id; }
+    else if (confirm("Remove " + e.name + "? Issued certificates are not affected.")) { S.engineers = S.engineers.filter(x => x !== e); await writeJSON("config/engineers.json", S.engineers); renderEngineers(); renderEngSelect(); }
+  });
+  renderEngSelect();
+}
+/* why an engineer cannot certify this Form 1 (empty string = OK) */
+function engProblem(e, date) {
+  const p = curProject(); const ty = p && p.amm;
+  if (!e.auth) return "no authorisation No.";
+  if (e.types && e.types.length && ty && !e.types.includes(ty)) return "no " + ty.replace("ATR", "ATR ") + " in authorisation";
+  if (e.validTo && (date || todayISO()) > e.validTo) return "authorisation expired " + fmtDate(e.validTo, "dmy");
+  return "";
+}
+function renderEngSelect() {
+  const cur = $("#f_eng").value || localStorage.getItem("f1_eng") || "";
+  const date = $("#f_date").value;
+  const list = S.engineers.slice().sort((a, b) => !!engProblem(a, date) - !!engProblem(b, date) || a.name.localeCompare(b.name));
+  $("#f_eng").innerHTML = '<option value="">Select certifying engineer...</option>' + list.map(e => {
+    const pr = engProblem(e, date);
+    return `<option value="${e.id}" ${pr ? 'disabled class="opt-off"' : ""}>${esc(e.name)}${e.auth ? "  " + esc(e.auth) : ""}${pr ? "  (" + esc(pr) + ")" : ""}</option>`;
+  }).join("");
+  const ce = S.engineers.find(e => e.id === cur);
+  if (ce && !engProblem(ce, date)) $("#f_eng").value = cur; else $("#f_eng").value = "";
+}
+async function addEngineer() {
+  const name = $("#e_name").value.trim(); if (!name) { toast("Name is required", "err"); return; }
+  const editId = $("#e_add").dataset.id;
+  S.engineers = await readJSON("config/engineers.json", []);
+  let e = S.engineers.find(x => x.id === editId) || S.engineers.find(x => x.name.toLowerCase() === name.toLowerCase());
+  if (!e) { e = { id: uid() }; S.engineers.push(e); }
+  if (e.pinHash && !editId) { toast("Engineer exists. Use Edit.", "err"); return; }
+  if (e.pinHash) {
+    const old = prompt("Current PIN of " + e.name + " (required to change this entry):"); if (old == null) return;
+    if ((await sha256(e.id + ":" + old)) !== e.pinHash) { toast("Wrong PIN", "err"); return; }
+  }
+  Object.assign(e, { name: name.toUpperCase(), auth: $("#e_auth").value.trim().toUpperCase(), sig: $("#e_sig").value, validTo: $("#e_valid").value,
+    types: $("#e_types").value.toUpperCase().split(/[\s,;]+/).filter(Boolean) });
+  const pin = $("#e_pin").value; if (pin) e.pinHash = await sha256(e.id + ":" + pin);
+  await writeJSON("config/engineers.json", S.engineers);
+  for (const id of ["e_name", "e_auth", "e_pin", "e_valid", "e_types"]) $("#" + id).value = ""; delete $("#e_add").dataset.id;
+  await renderEngineers(); toast("Saved " + esc(name), "ok", 2500);
+}
+function renderAmmInfo() {
+  $("#ammInfo").innerHTML = Object.values(DBS).map(db => `<span><b>${esc(db.type)}</b></span><span>${esc(db.manual)}, ${esc(revText({ amm: db.type }))}<br>${db.tasks.length} tasks, ${Object.keys(db.parts).length} part numbers</span>`).join("") || "<span>none loaded</span><span></span>";
+}
+function renderAll() { renderFooter(); renderProjects(); fillSettingsForm(); renderEngineers(); renderQueue(); renderLog(); renderAmmInfo(); renderRefs(); refreshRemarks(); }
+
+/* ====================================================================== */
+/*  Language (RU / EN) and theme (light / dark)                          */
+/* ====================================================================== */
+const APP_VERSION = "1.9", APP_DATE = "23.12.2026";
+document.title = "EASA Form 1 Generator " + APP_VERSION + " - Fleet Air International";
+const RU = {
+  "Update": "Обновить", "No AMM database found in the folder (data/amm_*.js)": "В папке нет базы AMM (data/amm_*.js)",
+  "Do not select a whole drive or a parent folder such as PART 145: the browser blocks them (\"contains system files\"). Open the folders down to EASA FORM 1 GENERATOR and select that folder.": "Не выбирайте весь диск или родительскую папку (например, PART 145): браузер их блокирует («contains system files»). Откройте папки до EASA FORM 1 GENERATOR и выберите именно её.",
+  "Workstation": "Рабочее место", "Rename workstation": "Переименовать рабочее место", "Check sync and numbering": "Проверить синхронизацию и нумерацию",
+  "Name of this workstation (shown in the log and to other PCs), e.g. ERA OFFICE or HANGAR LAPTOP:": "Название этого рабочего места (видно в журнале и на других ПК), например ERA OFFICE или HANGAR LAPTOP:",
+  "Sync / numbering problem found.": "Найдена проблема синхронизации / нумерации.",
+  "Do not issue new certificates until it is sorted out: open the files below, keep the correct one, void or delete the duplicate.": "Не выдавайте новые сертификаты, пока не разберётесь: откройте файлы ниже, оставьте правильный, дубль аннулируйте или удалите.",
+  "A sync or numbering problem was found (see the red banner). Issue anyway?": "Найдена проблема синхронизации или нумерации (см. красный блок вверху). Всё равно выдать?",
+  "No sync or numbering problems found.": "Проблем синхронизации и нумерации не найдено.",
+  "EASA Form 1 Generator": "Генератор EASA Form 1", "Aircraft": "Самолёт", "Folder: not connected": "Папка: не подключена",
+  "New Form 1": "Новая Form 1", "Queue": "Очередь", "Log": "Журнал", "Settings": "Настройки",
+  "Unit (blocks 6 - 11)": "Агрегат (блоки 6 - 11)", "8. Part No.": "8. Part No. (P/N)", "10. Serial No.": "10. Serial No. (S/N)", "9. Qty (e.a.)": "9. Кол-во (e.a.)",
+  "P/N or IPD ref": "P/N или IPD ref", "7. Description": "7. Наименование", "filled from AMM, can be edited": "заполняется из AMM, можно править",
+  "11. Status/Work:": "11. Status/Work:", "Removed as:": "Снят как:",
+  "Component status (block 12)": "Статус компонента (блок 12)", "Airworthiness tasks statement": "Фраза о задачах лётной годности",
+  "AMM references (IAW)": "Ссылки AMM (IAW)", "Unit not linked in the IPD: find the removal task manually": "Агрегата нет в IPD: найти задачу снятия вручную",
+  "task code, ATA or words": "код задачи, ATA или слова",
+  "Remarks (block 12)": "Remarks (блок 12)", "Edit remarks manually": "Править remarks вручную",
+  "Release (block 14)": "Выпуск (блок 14)", "14b/14d. Certifying engineer": "14b/14d. Certifying engineer", "14e. Date": "14e. Дата",
+  "Issue & save Form 1": "Выдать и сохранить Form 1", "Clear item": "Очистить",
+  "Add items from a list": "Добавить позиции списком", "Copy rows from Excel and paste below. Column order:": "Скопируйте строки из Excel и вставьте ниже. Порядок колонок:",
+  "(Qty optional). Description is taken from the AMM. Header rows are skipped.": "(Qty необязательно). Наименование берётся из AMM. Строки заголовков пропускаются.",
+  "Release the whole queue": "Выпуск всей очереди", "1. Review all (PDF)": "1. Просмотреть все (PDF)", "2. Sign and issue all": "2. Подписать и выдать все",
+  "For the certifying engineer: open the review PDF, check all certificates, then release them with one confirmation. Items without a description or an AMM task are not included.": "Для certifying engineer: откройте PDF для просмотра, проверьте все сертификаты и выпустите их одним подтверждением. Позиции без наименования или задачи AMM не включаются.",
+  "The queue has changed. Review the PDF again.": "Очередь изменилась. Просмотрите PDF ещё раз.", "Signature file not found": "Файл подписи не найден",
+  "Sync or numbering problem found, see the red banner.": "Проблема синхронизации или нумерации, см. красную плашку.",
+  "Add to queue": "Добавить в очередь", "Clear queue": "Очистить очередь", "Queue (shared, stored in config/queue.json)": "Очередь (общая, config/queue.json)",
+  "Search number, P/N, S/N, description...": "Поиск: номер, P/N, S/N, наименование...", "Reload": "Обновить", "Export CSV": "Экспорт CSV", "Print log (FAI.145-14) PDF": "Печать журнала (FAI.145-14) PDF",
+  "New aircraft": "Новый самолёт", "Aircraft ID (short)": "ID самолёта (кратко)", "Customer": "Заказчик",
+  "Aircraft type (text)": "Тип ВС (текст)", "AMM database": "База AMM", "Registration": "Регистрация", "Aircraft TSN": "TSN самолёта", "Aircraft CSN": "CSN самолёта",
+  "AMM revision text (empty = automatic from database)": "Ревизия AMM (пусто = из базы)", "Save aircraft": "Сохранить самолёт",
+  "Organisation and form": "Организация и форма", "1. Approving Competent Authority/Country": "1. Approving Competent Authority/Country", "4. Organisation name and address": "4. Organisation name and address",
+  "14c. Approval Ref.": "14c. Approval Ref.", "Date format (13e/14e)": "Формат даты (13e/14e)", "Tracking number prefix": "Префикс номера", "Digits": "Цифр",
+  "Start from (if no earlier records)": "Начать с (если записей нет)", "Form 1 footer": "Колонтитул Form 1", "Log footer": "Колонтитул журнала", "Save settings": "Сохранить настройки",
+  "Certifying engineers and signatures": "Certifying staff и подписи",
+  "Put each engineer's signature as a PNG (transparent background is best) into the": "Подпись каждого инженера положите в PNG (лучше с прозрачным фоном) в папку",
+  "folder, then pick it here. A PIN is optional: if set, the signature is only applied after the engineer enters it.": "и выберите её здесь. PIN необязателен: если задан, подпись ставится только после ввода PIN.",
+  "Name (as printed in 14d)": "Имя (как в 14d)", "NAME SURNAME": "ИМЯ ФАМИЛИЯ", "Authorisation No.": "№ авторизации", "Valid to": "Действует до", "Aircraft types (scope)": "Типы ВС (scope)",
+  "Signature file": "Файл подписи", "PIN (optional)": "PIN (необязательно)", "Add / update engineer": "Добавить / обновить", "Rescan signatures folder": "Перечитать папку подписей",
+  "AMM databases": "Базы AMM", "Program folder": "Папка программы", "Connected folder": "Подключена папка", "Connect another folder": "Подключить другую папку",
+  "Built from ATRnavX \"Line Maintenance\" XML with tools/build_amm_db.py. To add ATR 72, build data/amm_ATR72.js the same way; it appears here automatically.": "Собрано из XML ATRnavX \"Line Maintenance\" скриптом tools/build_amm_db.py. Для ATR 72 собирается data/amm_ATR72.js так же и появится здесь сам.",
+  "Connect the program folder": "Подключите папку программы", "Select the": "Выберите папку", "folder (the one with the start shortcut; the program uses its": "(где лежит ярлык запуска; программа работает в её подпапке",
+  "subfolder). Everything is saved there, so all PCs with access to the shared folder see the same log.": "). Всё сохраняется там, поэтому все ПК с доступом к общей папке видят один журнал.",
+  "Reconnect": "Переподключить", "automatic": "автоматически", "Choose folder...": "Выбрать папку...", "Works in Microsoft Edge or Google Chrome. When the browser asks, allow editing of files.": "Работает в Microsoft Edge или Google Chrome. Когда браузер спросит, разрешите редактирование файлов.",
+  "Certificate": "Сертификат", "Date": "Дата", "Description": "Наименование", "Status/Work": "Status/Work", "Issued by": "Выдал", "State": "Статус",
+  "issued": "выдан", "PDF": "PDF", "Copy to new": "Копировать в новую", "Void": "Аннулировать", "No certificates yet.": "Сертификатов пока нет.", "All aircraft": "Все самолёты",
+  "Qty": "Кол-во", "Description (AMM)": "Наименование (AMM)", "Load": "Открыть", "Queue is empty.": "Очередь пуста.",
+  "Name": "Имя", "Auth. No.": "№ авт.", "Types": "Типы", "Signature": "Подпись", "Edit": "Изменить", "No engineers yet.": "Инженеров пока нет.", "(no signature)": "(без подписи)",
+  "Select certifying engineer...": "Выберите certifying engineer...", "none": "нет", "PIN set": "PIN задан",
+  "No AMM task yet. It is taken from the IPD after the P/N is entered.": "Задачи AMM пока нет. Она берётся из IPD после ввода P/N.",
+  "Nothing found.": "Ничего не найдено.", "(from AMM task)": "(из задачи AMM)", "(select the task)": "(выберите задачу)", "(P/N not in IPD: type it)": "(P/N нет в IPD: введите вручную)",
+  "(IPD keyword: check)": "(ключевое слово IPD: проверьте)", "(copied)": "(скопировано)",
+  "Loaded from the queue. It will be removed from the queue when the Form 1 is issued.": "Открыто из очереди. После выдачи Form 1 позиция уйдёт из очереди.",
+  "No AMM removal task found for this P/N. Find it below.": "Для этого P/N задача снятия не найдена. Найдите её ниже.",
+  "No AMM task is linked to this P/N in the IPD. Removal tasks in the same ATA section, select the right one:": "В IPD к этому P/N не привязана задача AMM. Задачи снятия в этом разделе ATA, выберите нужную:",
+  "Tasks linked to the same IPD figure. Select where the unit was removed from:": "Задачи по той же фигуре IPD. Выберите, откуда снят агрегат:",
+  "Wrong PIN": "Неверный PIN", "Aircraft saved": "Самолёт сохранён", "Settings saved": "Настройки сохранены", "Reloaded": "Обновлено", "Nothing to print": "Нечего печатать",
+  "Aircraft ID is required": "Нужен ID самолёта", "Aircraft ID already exists": "Такой ID самолёта уже есть", "Name is required": "Нужно имя", "Engineer exists. Use Edit.": "Инженер уже есть. Нажмите Изменить.",
+  "Description is empty: select the position or the AMM task": "Наименование пустое: выберите позицию или задачу AMM",
+  "Stored PDF not found, regenerated from the record.": "Сохранённый PDF не найден, пересоздан из записи.",
+  "Nothing recognised. Expected columns: P/N, S/N, Qty.": "Ничего не распознано. Ожидаются колонки: P/N, S/N, Qty.",
+  "No AMM reference selected. Issue anyway?": "Ссылка AMM не выбрана. Всё равно выдать?", "Remove all items from the queue?": "Удалить все позиции из очереди?", "Your name:": "Ваше имя:",
+  "Open": "Открыть", "Delete completely": "Удалить полностью", "Number does not match. Nothing deleted.": "Номер не совпадает. Ничего не удалено.", "Download": "Скачать", "(edited)": "(изменено вручную)", "no AMM task linked": "задача AMM не привязана", "P/N not in IPD": "P/N нет в IPD", "VOID": "АННУЛИРОВАН", "Next number:": "Следующий номер:", "task found": "задача найдена"
+};
+const RU_RX = [
+  [/^New version (.+) available\.$/, "Доступна новая версия $1."],
+  [/^AMM database (.+) could not be read: (.*)$/, "Не удалось прочитать базу AMM $1: $2"],
+  [/^Ready: (\d+) of (\d+)$/, "Готово к выпуску: $1 из $2"], [/^Issued: (\d+) of (\d+)$/, "Выдано: $1 из $2"],
+  [/^Workstation (.+) has just issued certificates\. Wait 10 minutes and let Nextcloud sync\.$/, "Рабочее место $1 только что выдавало сертификаты. Подождите 10 минут, пока Nextcloud синхронизируется."],
+  [/^Already issued: (.+)\. Remove these items from the queue\.$/, "Уже выданы: $1. Удалите эти позиции из очереди."],
+  [/^(.+), (\S+): I have reviewed all (\d+) certificates and release them to service with my signature\. Continue\?$/, "$1, $2: я проверил все сертификаты ($3 шт.) и выпускаю их со своей подписью. Продолжить?"],
+  [/^Workstation (.+) issued (.+) (\d+) min ago\.[\s\S]*Continue\?$/, "Рабочее место $1 выдало $2 $3 мин назад. Его последние сертификаты могли ещё не синхронизироваться на этот ПК, и один номер может быть выдан дважды. Дождитесь синхронизации Nextcloud (зелёная галочка) и убедитесь, что $1 сейчас не выдаёт. Продолжить?"],
+  [/^Nextcloud conflict copy: (.+)$/, "Конфликтная копия Nextcloud: $1"],
+  [/^Number (.+) is used by (\d+) records: (.+)$/, "Номер $1 используется в $2 записях: $3"],
+  [/^Problems found: (\d+)$/, "Найдено проблем: $1"],
+  [/^Delete (\S+) completely\?[\s\S]*$/, "Удалить $1 полностью?\n\nЗапись, её PDF и копия VOID будут удалены из папки и из журнала. Отменить это нельзя.\nДля настоящего сертификата, выданного по ошибке, используйте «Аннулировать»."],
+  [/^This P\/N is fitted in (\d+) positions\. Select where the unit was removed from:$/, "Этот P/N стоит в $1 позициях. Выберите, откуда снят агрегат:"],
+  [/^(\d+) positions: select on load$/, "$1 позиций: выбрать при открытии"],
+  [/^Next number: (.+)$/, "Следующий номер: $1"],
+  [/^Fill in: (.+)$/, "Заполните: $1"],
+  [/^(\d+) item\(s\) added to the queue\.$/, "В очередь добавлено: $1"],
+  [/^(\d+) item\(s\) left in the queue\.$/, "В очереди осталось: $1"],
+  [/^(\d+) signature file\(s\) found$/, "Найдено файлов подписей: $1"],
+  [/^issued and saved to (.+)$/, "выдан и сохранён в $1"],
+  [/^(.+) marked VOID\.$/, "$1 аннулирован."],
+  [/^Saved to (.+)$/, "Сохранено в $1"], [/^(.+) deleted\.$/, "$1 удалён."], [/^To confirm, type the certificate number: (.+)$/, "Для подтверждения введите номер сертификата: $1"], [/^Download (.+) PDF$/, "Скачать PDF $1"], [/^Saved (.+)$/, "Сохранено: $1"],
+  [/^Saving failed: (.+)$/, "Ошибка сохранения: $1"], [/^Preview error: (.+)$/, "Ошибка предпросмотра: $1"],
+  [/^Remove (.+)\? Issued certificates are not affected\.$/, "Удалить $1? Выданные сертификаты не затрагиваются."],
+  [/^PIN for (.+)$/, "PIN для $1"],
+  [/^Void (.+)\? Enter the reason:$/, "Аннулировать $1? Укажите причину:"],
+  [/^No signature file found for (.+)\. Issue without electronic signature \(to be signed by hand\)\?$/, "Файл подписи для $1 не найден. Выдать без электронной подписи (подписать вручную)?"],
+  [/^(.+) was already issued for P\/N (.+) S\/N (.+)\. Issue another one\?$/, "$1 уже выдан на P/N $2 S/N $3. Выдать ещё один?"],
+  [/^(.*)\(no (ATR \d+) in authorisation\)$/, "$1(в авторизации нет $2)"], [/^(.*)\(authorisation expired (.+)\)$/, "$1(авторизация истекла $2)"],
+  [/^(.+): no (ATR \d+) in authorisation$/, "$1: в авторизации нет $2"], [/^(.+): authorisation expired (.+)$/, "$1: авторизация истекла $2"],
+  [/^Folder: (.+)$/, "Папка: $1"],
+  [/^IPD ref (.+) = P\/N$/, "IPD ref $1 = P/N"], [/^P\/N corrected to the IPD spelling:$/, "P/N исправлен по написанию IPD:"],
+  [/^(IPD ref|P\/N) (.+) matches several part numbers:$/, "$1 $2 соответствует нескольким P/N:"],
+  [/^(IPD ref|P\/N) not found in the (\w+) IPD \(vendor items such as engines, propellers and landing gears are not in it\)\. Type the description and find the removal task below\.$/, "$1 не найден в IPD $2 (вендорских агрегатов: двигатели, винты, шасси, в нём нет). Введите наименование и найдите задачу снятия ниже."],
+  [/^file missing: (.+)$/, "файл не найден: $1"]
+];
+let LANG = localStorage.getItem("f1_lang") || "ru";
+function tr(str) {
+  if (LANG !== "ru" || str == null) return str;
+  const k = String(str).trim(); if (!k) return str;
+  if (RU[k] != null) return String(str).replace(k, RU[k]);
+  for (const [re, rep] of RU_RX) if (re.test(k)) return String(str).replace(k, k.replace(re, rep));
+  return str;
+}
+const ORIG = new WeakMap();
+const SKIP = new Set(["SCRIPT", "STYLE", "CODE", "TEXTAREA", "IFRAME"]);
+function translateTree(root) {
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+  let n = root;
+  while (n) {
+    if (n.nodeType === 3) {
+      const par = n.parentElement;
+      if (par && !SKIP.has(par.tagName) && !par.closest(".notr")) {
+        if (!ORIG.has(n)) ORIG.set(n, n.nodeValue);
+        const v = LANG === "ru" ? tr(ORIG.get(n)) : ORIG.get(n);
+        if (n.nodeValue !== v) n.nodeValue = v;
+      }
+    } else if (n.nodeType === 1) {
+      for (const at of ["placeholder", "title"]) if (n.hasAttribute && n.hasAttribute(at)) {
+        const key = "data-o-" + at; if (!n.hasAttribute(key)) n.setAttribute(key, n.getAttribute(at));
+        const v = LANG === "ru" ? tr(n.getAttribute(key)) : n.getAttribute(key);
+        if (n.getAttribute(at) !== v) n.setAttribute(at, v);
+      }
+    }
+    n = walk.nextNode();
+  }
+}
+const mo = new MutationObserver(muts => {
+  mo.disconnect();
+  for (const m of muts) {
+    if (m.type === "characterData") { ORIG.set(m.target, m.target.nodeValue); translateTree(m.target.parentElement || document.body); }
+    else m.addedNodes.forEach(nd => translateTree(nd.nodeType === 3 ? nd.parentElement || document.body : nd));
+  }
+  mo.observe(document.body, { childList: true, subtree: true, characterData: true });
+});
+const _confirm = window.confirm.bind(window), _prompt = window.prompt.bind(window);
+window.confirm = m => _confirm(tr(m));
+window.prompt = (m, d) => _prompt(tr(m), d);
+function setLang(l) {
+  LANG = l; localStorage.setItem("f1_lang", l); document.documentElement.lang = l;
+  translateTree(document.body); renderFooter();
+}
+function setTheme(t) {
+  document.documentElement.dataset.theme = t; localStorage.setItem("f1_theme", t); renderFooter();
+}
+function renderFooter() {
+  const ru = LANG === "ru"; const th = document.documentElement.dataset.theme || "light";
+  const db = curDB && S.settings ? curDB() : null;
+  $("#footer").innerHTML = `<div class="segs"><div class="seg"><button data-lang="ru" class="${ru ? "on" : ""}">RU</button><button data-lang="en" class="${ru ? "" : "on"}">EN</button></div>` +
+    `<div class="seg"><button data-th="light" class="${th === "light" ? "on" : ""}">${ru ? "Светлая" : "Light"}</button><button data-th="dark" class="${th === "dark" ? "on" : ""}">${ru ? "Тёмная" : "Dark"}</button></div></div>` +
+    `<div class="notr">EASA Form 1 Generator ${APP_VERSION} ${ru ? "от" : "of"} ${APP_DATE}${db ? " · AMM " + esc(db.type) + " " + esc(revText(curProject())) : ""}</div>` +
+    `<div class="notr">Yevhenii Razborov · ${ru ? "замечания и идеи" : "remarks and ideas"}: <a href="mailto:era@fleetair.eu">era@fleetair.eu</a></div>`;
+  $$("#footer [data-lang]").forEach(b => b.onclick = () => setLang(b.dataset.lang));
+  $$("#footer [data-th]").forEach(b => b.onclick = () => setTheme(b.dataset.th));
+}
+document.documentElement.dataset.theme = localStorage.getItem("f1_theme") || "light";
+
+/* ====================================================================== */
+/*  Wiring                                                                */
+/* ====================================================================== */
+function switchTab(id) { $$("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === id)); $$(".tab").forEach(t => t.classList.toggle("on", t.id === id)); }
+$$("nav button").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+$("#hdrLogo").src = F1_ASSETS.logo;
+$("#f_date").value = todayISO();
+$("#ovPick").onclick = pickFolder; $("#btnChangeFolder").onclick = pickFolder;
+$("#btnStation").onclick = () => { askStation(true); if (S.root) touchStation(); };
+$("#btnSyncCheck").onclick = async () => { if (!S.root) return; await loadRecords(); renderLog(); const n = (await syncCheck()).length; toast(n ? "Problems found: " + n : "No sync or numbering problems found.", n ? "err" : "ok"); };
+const pnDeb = debounce(() => pnLookup(true), 350);
+$("#f_pn").addEventListener("input", pnDeb);
+for (const id of ["f_desc", "f_sn", "f_qty", "f_ctsn", "f_ccsn", "f_ctso", "f_ccso", "f_aw", "f_date", "f_pn"]) $("#" + id).addEventListener("input", refreshRemarks);
+$("#f_date").addEventListener("change", renderEngSelect);
+$("#f_eng").addEventListener("change", () => { localStorage.setItem("f1_eng", $("#f_eng").value); schedulePreview(); });
+$("#f_remarks").addEventListener("input", schedulePreview);
+$("#f_desc").addEventListener("input", () => { S.descManual = true; $("#descSrc").textContent = "(edited)"; });
+$("#f_manual").addEventListener("change", () => { $("#f_remarks").readOnly = !$("#f_manual").checked; refreshRemarks(); });
+$("#ammQ").addEventListener("input", debounce(renderAmmResults, 200));
+$("#btnIssue").onclick = issue; $("#btnClear").onclick = clearItem;
+$("#qAdd").onclick = addToQueue; $("#qReview").onclick = reviewQueue; $("#qIssueAll").onclick = issueQueue; $("#qEng").onchange = renderBatch;
+$("#qClear").onclick = async () => { if (!confirm("Remove all items from the queue?")) return; S.queue = []; await writeJSON("config/queue.json", []); renderQueue(); };
+$("#logQ").addEventListener("input", debounce(renderLog, 200)); $("#logProj").addEventListener("change", renderLog);
+$("#btnReload").onclick = async () => { await loadRecords(); S.queue = await readJSON("config/queue.json", []); renderLog(); renderQueue(); toast("Reloaded", "", 1500); };
+$("#btnCsv").onclick = () => downloadBlob(new Blob([csvOf(filteredRecords())], { type: "text/csv" }), "EASA_Form1_Log_" + todayISO() + ".csv");
+$("#btnLogPdf").onclick = async () => {
+  const recs = filteredRecords(); if (!recs.length) { toast("Nothing to print", "err"); return; }
+  const blob = (await buildLogPdf(recs)).output("blob");
+  const name = "EASA_Form1_Log_" + ($("#logProj").value || "ALL") + "_" + todayISO() + ".pdf";
+  try { await writeFile("log/" + fileSafe(name), blob); } catch (e) {}
+  downloadBlob(blob, fileSafe(name));
+  toast("Saved to log/" + esc(fileSafe(name)), "ok", 4000);
+};
+$("#projSel").onchange = async () => { S.settings.activeProject = $("#projSel").value; await saveSettings(); renderProjects(); renderEngSelect(); S.lastPn = null; pnLookup(true); };
+$("#sp_sel").onchange = () => fillProjectForm(S.settings.projects.find(p => p.id === $("#sp_sel").value));
+$("#sp_new").onclick = () => { $("#sp_sel").value = ""; fillProjectForm({ amm: Object.keys(DBS)[0] || "ATR42", acType: "ATR 42-320" }); };
+$("#sp_save").onclick = saveProject; $("#s_save").onclick = saveSettingsForm;
+$("#e_add").onclick = addEngineer;
+$("#e_refresh").onclick = async () => { S.sigCache = {}; await scanSignatures(); renderEngineers(); toast(S.sigFiles.length + " signature file(s) found", "", 2500); };
+window.addEventListener("error", e => toast("Error: " + esc(e.message), "err", 8000));
+setLang(LANG); mo.observe(document.body, { childList: true, subtree: true, characterData: true });
+initStorage();
+
+/* Web version (https): offline cache via service worker and "new version" banner (1.9).
+   version.json on the server holds the current version; checked at start and every 10 minutes. */
+if (location.protocol === "https:" || location.hostname === "localhost") {
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  const checkUpdate = async () => {
+    try {
+      const v = await fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
+      if (v && v.version && v.version !== APP_VERSION) {
+        const b = $("#updBanner");
+        b.innerHTML = `<span>New version ${esc(v.version)} available.</span> <button class="btn sm pri" id="updBtn">Update</button>`;
+        b.style.display = "flex";
+        $("#updBtn").onclick = async () => {
+          try { const regs = await navigator.serviceWorker.getRegistrations(); for (const r of regs) await r.update(); const ks = await caches.keys(); for (const k of ks) await caches.delete(k); } catch (e) {}
+          location.reload();
+        };
+      }
+    } catch (e) {}
+  };
+  checkUpdate(); setInterval(checkUpdate, 10 * 60 * 1000);
+}
+</script>
+</body>
+</html>
