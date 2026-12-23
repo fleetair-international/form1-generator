@@ -24,7 +24,8 @@ header .title{font-weight:600;font-size:15px}
 header .sp{flex:1}
 header .pill{font-size:12px;padding:3px 9px;border-radius:10px;background:rgba(255,255,255,.12)}
 header .pill.ok{background:rgba(31,138,76,.85)}header .pill.bad{background:rgba(192,57,43,.9)}
-header select{font:inherit;padding:3px 6px;border-radius:4px;border:0;width:auto;max-width:260px}
+header select{font:inherit;padding:3px 6px;border-radius:4px;border:0;width:auto;min-width:150px;max-width:260px}
+header .grp{display:flex;align-items:center;gap:7px}header .grp .small{opacity:.75;font-size:12px}
 nav{display:flex;gap:2px;padding:0 16px;background:var(--navy2)}
 nav button{background:none;border:0;color:#cfd6ea;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
 nav button.on{color:#fff;border-bottom-color:#7fb0ff}
@@ -48,7 +49,7 @@ input[readonly]{background:var(--soft)}
 .pos:hover{background:var(--hover)}.pos.sel{background:var(--sel);border-color:var(--selbd)}.pos .t{flex:1}
 .opt-off{color:var(--muted)}
 textarea{resize:vertical}
-.btn{font:inherit;font-weight:600;padding:6px 13px;border-radius:5px;border:1px solid var(--inbd);background:var(--card);cursor:pointer;color:var(--text)}
+.btn{font:inherit;font-weight:600;white-space:nowrap;padding:6px 13px;border-radius:5px;border:1px solid var(--inbd);background:var(--card);cursor:pointer;color:var(--text)}
 .btn:hover{background:var(--hover)}
 .btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}.btn.pri:hover{background:#2a62c4}
 .btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
@@ -97,8 +98,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--navy2);margin:6px 0}
   <img id="hdrLogo" alt="Fleet Air">
   <span class="title">EASA Form 1 Generator</span>
   <span class="sp"></span>
-  <span class="small">Aircraft</span>
-  <select id="projSel"></select>
+  <span class="grp"><span class="small">Aircraft</span><select id="projSel"></select></span>
   <span id="ammPill" class="pill">AMM</span>
   <span id="fsPill" class="pill bad">Folder: not connected</span>
 </header>
@@ -214,7 +214,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--navy2);margin:6px 0}
   <div>
    <div class="card">
     <h3>Aircraft</h3>
-    <div class="row"><div class="f"><label>Aircraft</label><select id="sp_sel"></select></div><div class="f" style="flex:0;justify-content:flex-end"><button class="btn sm" id="sp_new">New aircraft</button></div></div>
+    <div class="row"><div class="f"><label>Select aircraft</label><select id="sp_sel"></select></div><div class="f" style="flex:0 0 auto;min-width:0;justify-content:flex-end"><button class="btn" id="sp_new">New aircraft</button></div></div>
     <div class="row"><div class="f"><label>Aircraft ID (short)</label><input id="sp_id"></div><div class="f"><label>Customer</label><input id="sp_customer"></div></div>
     <div class="row"><div class="f"><label>5. Work Order/Contract/Invoice</label><input id="sp_wo"></div></div>
     <div class="row"><div class="f"><label>Aircraft type (text)</label><input id="sp_acType"></div><div class="f"><label>AMM database</label><select id="sp_amm"></select></div></div>
@@ -721,7 +721,7 @@ function buildForm1(rec, opts = {}) {
     else d.text(t, x, y, o);
   };
   const box = (x1, y1, x2, y2) => d.rect(x1, y1, x2 - x1, y2 - y1);
-  const cbox = (x, y, filled) => { d.setLineWidth(0.25); if (filled) d.rect(x, y, 3.4, 3.4, "F"); else d.rect(x, y, 3.4, 3.4); };
+  const cbox = (x, y, checked) => { d.setLineWidth(0.25); d.setDrawColor(0, 0, 0); d.rect(x, y, 3.4, 3.4); if (checked) { d.setLineWidth(0.45); d.line(x + 0.7, y + 0.7, x + 2.7, y + 2.7); d.line(x + 2.7, y + 0.7, x + 0.7, y + 2.7); d.setLineWidth(0.25); } };
 
   // grey area of block 13 (template shading)
   d.setFillColor(191, 191, 191); d.rect(L, 94, 130, 52, "F"); d.setFillColor(0, 0, 0);
@@ -1271,7 +1271,7 @@ function renderAll() { renderFooter(); renderProjects(); fillSettingsForm(); ren
 /* ====================================================================== */
 /*  Language (RU / EN) and theme (light / dark)                          */
 /* ====================================================================== */
-const APP_VERSION = "1.9", APP_DATE = "23.12.2026";
+const APP_VERSION = "1.10", APP_DATE = "23.12.2026";
 document.title = "EASA Form 1 Generator " + APP_VERSION + " - Fleet Air International";
 const RU = {
   "Update": "Обновить", "No AMM database found in the folder (data/amm_*.js)": "В папке нет базы AMM (data/amm_*.js)",
@@ -1301,7 +1301,7 @@ const RU = {
   "Sync or numbering problem found, see the red banner.": "Проблема синхронизации или нумерации, см. красную плашку.",
   "Add to queue": "Добавить в очередь", "Clear queue": "Очистить очередь", "Queue (shared, stored in config/queue.json)": "Очередь (общая, config/queue.json)",
   "Search number, P/N, S/N, description...": "Поиск: номер, P/N, S/N, наименование...", "Reload": "Обновить", "Export CSV": "Экспорт CSV", "Print log (FAI.145-14) PDF": "Печать журнала (FAI.145-14) PDF",
-  "New aircraft": "Новый самолёт", "Aircraft ID (short)": "ID самолёта (кратко)", "Customer": "Заказчик",
+  "New aircraft": "Новый самолёт", "Select aircraft": "Выбор самолёта", "Aircraft ID (short)": "ID самолёта (кратко)", "Customer": "Заказчик",
   "Aircraft type (text)": "Тип ВС (текст)", "AMM database": "База AMM", "Registration": "Регистрация", "Aircraft TSN": "TSN самолёта", "Aircraft CSN": "CSN самолёта",
   "AMM revision text (empty = automatic from database)": "Ревизия AMM (пусто = из базы)", "Save aircraft": "Сохранить самолёт",
   "Organisation and form": "Организация и форма", "1. Approving Competent Authority/Country": "1. Approving Competent Authority/Country", "4. Organisation name and address": "4. Organisation name and address",
